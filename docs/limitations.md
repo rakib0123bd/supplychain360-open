@@ -40,10 +40,10 @@ Read this before relying on the software or citing its results.
 - **Event history is tamper-evident, not tamper-proof.** See `docs/methodology.md`, section 5.
 - **Single writer assumed.** Two processes ingesting into the same database at the same time could interleave
   events; concurrent writers are not handled.
-- **PostgreSQL not exercised.** The code uses portable SQLAlchemy Core and a CI job with a PostgreSQL service
-  is defined, but no test has been run against PostgreSQL in the development environment.
-- **Docker not built.** `Dockerfile` and `docker-compose.yml` have not been built or run in the development
-  environment. A CI build job is defined.
+- **PostgreSQL barely exercised.** The code uses portable SQLAlchemy Core. One end-to-end test runs against
+  PostgreSQL 16 in CI and passed on its first run (2026-12-13 (UTC)); nothing else has been run on PostgreSQL.
+- **Docker built, not run.** The CI job that builds the image passed on its first run (2026-12-13 (UTC)). The
+  container has not been started and `docker-compose.yml` has not been exercised.
 - **Scale.** Tested up to a few thousand shipments in memory. Each ingest replaces the shipment snapshot; there
   is no incremental ingest and no archival of old shipments.
 - **The dashboard keeps its workflow state in memory** (an in-process SQLite database). Restarting it resets

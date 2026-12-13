@@ -7,7 +7,7 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Planned
-- Run and record the PostgreSQL integration test and Docker build in CI.
+- Run the Docker image and `docker-compose.yml` end to end.
 - Independent user testing sessions (see `docs/validation_protocol.md`, section 5).
 - Join test against live exports from the four sibling projects on a shared dataset.
 - Archive a tagged release and add its DOI to `CITATION.cff`.

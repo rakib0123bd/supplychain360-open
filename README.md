@@ -134,11 +134,11 @@ None of this measures performance in a real supply chain.
 
 | Item | Status |
 |---|---|
-| Source code, tests, CI workflow | Available. 54 tests pass locally on Python 3.12 / Windows 11 (1 PostgreSQL test skipped). |
+| Source code, tests, CI workflow | Available. 54 tests pass locally on Python 3.12 / Windows 11 (1 PostgreSQL test skipped). First GitHub Actions run (2026-12-13 (UTC)): all four jobs passed (SQLite on Python 3.11 and 3.12, PostgreSQL, Docker build). |
 | Data | Synthetic only. No real company, carrier or tariff data. |
 | Validation | On synthetic data only, as described above. |
-| PostgreSQL | Supported in code through SQLAlchemy; **not exercised** in the development environment. A CI job is defined for it. |
-| Docker | `Dockerfile` and `docker-compose.yml` provided; **not built** in the development environment. A CI job is defined for it. |
+| PostgreSQL | Supported through SQLAlchemy. Not exercised in the development environment; the CI job that runs `tests/test_postgres.py` (one end-to-end test) against PostgreSQL 16 passed on its first run (2026-12-13 (UTC)). |
+| Docker | The CI job that builds the image passed on its first run (2026-12-13 (UTC)). The image has **not been run**, and `docker-compose.yml` has not been exercised anywhere. |
 | Integration with sibling projects | Feed formats agreed and each sibling's committed example export is loaded in tests (`examples/sibling_exports/`). No joint run on one shared dataset yet. |
 | Independent user testing | Not yet performed. |
 | Independent technical review | None yet. See [`docs/reviews/`](docs/reviews/). |
@@ -168,7 +168,7 @@ reports/              generated validation report
 
 ## Roadmap
 
-1. Run CI (SQLite, PostgreSQL, Docker build) and fix what it finds.
+1. Run the Docker image and `docker-compose.yml` end to end; widen the PostgreSQL tests beyond the single CI test.
 2. Joint end-to-end run with the four sibling projects on one shared dataset.
 3. Independent user testing with logistics staff; publish the session notes, including problems found.
 4. Authentication and role separation for the API (currently none: run it on a trusted network only).
