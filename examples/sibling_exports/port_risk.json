@@ -1,0 +1,124 @@
+{
+  "schema": "portwatch.port_risk/v1",
+  "generated_at": "2026-12-13T03:36:09+00:00",
+  "data_label": "public",
+  "ports": [
+    {
+      "port_code": "USCHS",
+      "port_name": "Charleston",
+      "period": "2023-09",
+      "risk_score": 0.0501,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "National container-vessel dwell 27 h",
+        "Seasonal pattern for September",
+        "Year-over-year throughput change -9%"
+      ]
+    },
+    {
+      "port_code": "USHOU",
+      "port_name": "Houston",
+      "period": "2023-09",
+      "risk_score": 0.0861,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "National container-vessel dwell 27 h",
+        "Prior month throughput +5% vs its trailing average",
+        "Year-over-year throughput change -20%"
+      ]
+    },
+    {
+      "port_code": "USLAX",
+      "port_name": "Los Angeles",
+      "period": "2023-09",
+      "risk_score": 0.3258,
+      "risk_level": "moderate",
+      "alert": false,
+      "drivers": [
+        "National container-vessel dwell 27 h",
+        "Month-over-month throughput change +21%",
+        "Latest month throughput +19% vs trailing 12-month average"
+      ]
+    },
+    {
+      "port_code": "USLGB",
+      "port_name": "Long Beach",
+      "period": "2023-09",
+      "risk_score": 0.0813,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "National container-vessel dwell 27 h",
+        "Month-over-month throughput change +18%",
+        "Latest month throughput +7% vs trailing 12-month average"
+      ]
+    },
+    {
+      "port_code": "USNYC",
+      "port_name": "New York/New Jersey",
+      "period": "2023-09",
+      "risk_score": 0.0865,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "National container-vessel dwell 27 h",
+        "Prior month throughput +5% vs its trailing average",
+        "Year-over-year throughput change -21%"
+      ]
+    },
+    {
+      "port_code": "USOAK",
+      "port_name": "Oakland",
+      "period": "2023-09",
+      "risk_score": 0.106,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "National container-vessel dwell 27 h",
+        "Prior month throughput +3% vs its trailing average",
+        "Year-over-year throughput change -15%"
+      ]
+    },
+    {
+      "port_code": "USORF",
+      "port_name": "Norfolk (Port of Virginia)",
+      "period": "2023-09",
+      "risk_score": 0.1257,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "National container-vessel dwell 27 h",
+        "Prior month throughput +4% vs its trailing average",
+        "Year-over-year throughput change -16%"
+      ]
+    },
+    {
+      "port_code": "USSAV",
+      "port_name": "Savannah",
+      "period": "2023-09",
+      "risk_score": 0.0535,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "National container-vessel dwell 27 h",
+        "Year-over-year throughput change -28%",
+        "Seasonal pattern for September"
+      ]
+    },
+    {
+      "port_code": "USSEA",
+      "port_name": "Seattle-Tacoma (NWSA)",
+      "period": "2023-09",
+      "risk_score": 0.0252,
+      "risk_level": "low",
+      "alert": false,
+      "drivers": [
+        "National container-vessel dwell 27 h",
+        "Year-over-year throughput change -22%",
+        "Seasonal pattern for September"
+      ]
+    }
+  ]
+}

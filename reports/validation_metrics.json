@@ -1,0 +1,424 @@
+{
+  "software_version": "0.1.0",
+  "generated": "2026-12-13 03:18 UTC",
+  "environment": {
+    "python": "3.12.10",
+    "system": "Windows",
+    "machine": "AMD64"
+  },
+  "data": "synthetic (seeded generator, supplychain360.demo_data)",
+  "detection_sweep": [
+    {
+      "defect_rate": 0.0,
+      "worlds": 20,
+      "shipments_evaluated": 6000,
+      "overall": {
+        "tp": 4919,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "by_type": {
+        "FREIGHT_DELAY": {
+          "tp": 819,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PORT_CONGESTION": {
+          "tp": 794,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "DND_EXPOSURE": {
+          "tp": 871,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "DATA_MISMATCH": {
+          "tp": 504,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "INVENTORY_RISK": {
+          "tp": 1393,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PRODUCTION_DISRUPTION": {
+          "tp": 538,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "false_alerts_per_100_shipments": 0.0,
+      "severity_agreement": 1.0
+    },
+    {
+      "defect_rate": 0.02,
+      "worlds": 20,
+      "shipments_evaluated": 6000,
+      "overall": {
+        "tp": 4727,
+        "fp": 1,
+        "fn": 192,
+        "precision": 0.9998,
+        "recall": 0.961,
+        "f1": 0.98
+      },
+      "by_type": {
+        "FREIGHT_DELAY": {
+          "tp": 806,
+          "fp": 0,
+          "fn": 13,
+          "precision": 1.0,
+          "recall": 0.9841,
+          "f1": 0.992
+        },
+        "PORT_CONGESTION": {
+          "tp": 757,
+          "fp": 0,
+          "fn": 37,
+          "precision": 1.0,
+          "recall": 0.9534,
+          "f1": 0.9761
+        },
+        "DND_EXPOSURE": {
+          "tp": 826,
+          "fp": 1,
+          "fn": 45,
+          "precision": 0.9988,
+          "recall": 0.9483,
+          "f1": 0.9729
+        },
+        "DATA_MISMATCH": {
+          "tp": 495,
+          "fp": 0,
+          "fn": 9,
+          "precision": 1.0,
+          "recall": 0.9821,
+          "f1": 0.991
+        },
+        "INVENTORY_RISK": {
+          "tp": 1341,
+          "fp": 0,
+          "fn": 52,
+          "precision": 1.0,
+          "recall": 0.9627,
+          "f1": 0.981
+        },
+        "PRODUCTION_DISRUPTION": {
+          "tp": 502,
+          "fp": 0,
+          "fn": 36,
+          "precision": 1.0,
+          "recall": 0.9331,
+          "f1": 0.9654
+        }
+      },
+      "false_alerts_per_100_shipments": 0.017,
+      "severity_agreement": 0.9994
+    },
+    {
+      "defect_rate": 0.05,
+      "worlds": 20,
+      "shipments_evaluated": 6000,
+      "overall": {
+        "tp": 4484,
+        "fp": 0,
+        "fn": 435,
+        "precision": 1.0,
+        "recall": 0.9116,
+        "f1": 0.9537
+      },
+      "by_type": {
+        "FREIGHT_DELAY": {
+          "tp": 784,
+          "fp": 0,
+          "fn": 35,
+          "precision": 1.0,
+          "recall": 0.9573,
+          "f1": 0.9782
+        },
+        "PORT_CONGESTION": {
+          "tp": 708,
+          "fp": 0,
+          "fn": 86,
+          "precision": 1.0,
+          "recall": 0.8917,
+          "f1": 0.9427
+        },
+        "DND_EXPOSURE": {
+          "tp": 780,
+          "fp": 0,
+          "fn": 91,
+          "precision": 1.0,
+          "recall": 0.8955,
+          "f1": 0.9449
+        },
+        "DATA_MISMATCH": {
+          "tp": 459,
+          "fp": 0,
+          "fn": 45,
+          "precision": 1.0,
+          "recall": 0.9107,
+          "f1": 0.9533
+        },
+        "INVENTORY_RISK": {
+          "tp": 1282,
+          "fp": 0,
+          "fn": 111,
+          "precision": 1.0,
+          "recall": 0.9203,
+          "f1": 0.9585
+        },
+        "PRODUCTION_DISRUPTION": {
+          "tp": 471,
+          "fp": 0,
+          "fn": 67,
+          "precision": 1.0,
+          "recall": 0.8755,
+          "f1": 0.9336
+        }
+      },
+      "false_alerts_per_100_shipments": 0.0,
+      "severity_agreement": 0.9949
+    },
+    {
+      "defect_rate": 0.1,
+      "worlds": 20,
+      "shipments_evaluated": 6000,
+      "overall": {
+        "tp": 4164,
+        "fp": 8,
+        "fn": 755,
+        "precision": 0.9981,
+        "recall": 0.8465,
+        "f1": 0.9161
+      },
+      "by_type": {
+        "FREIGHT_DELAY": {
+          "tp": 745,
+          "fp": 0,
+          "fn": 74,
+          "precision": 1.0,
+          "recall": 0.9096,
+          "f1": 0.9527
+        },
+        "PORT_CONGESTION": {
+          "tp": 683,
+          "fp": 0,
+          "fn": 111,
+          "precision": 1.0,
+          "recall": 0.8602,
+          "f1": 0.9248
+        },
+        "DND_EXPOSURE": {
+          "tp": 705,
+          "fp": 8,
+          "fn": 166,
+          "precision": 0.9888,
+          "recall": 0.8094,
+          "f1": 0.8902
+        },
+        "DATA_MISMATCH": {
+          "tp": 413,
+          "fp": 0,
+          "fn": 91,
+          "precision": 1.0,
+          "recall": 0.8194,
+          "f1": 0.9008
+        },
+        "INVENTORY_RISK": {
+          "tp": 1196,
+          "fp": 0,
+          "fn": 197,
+          "precision": 1.0,
+          "recall": 0.8586,
+          "f1": 0.9239
+        },
+        "PRODUCTION_DISRUPTION": {
+          "tp": 422,
+          "fp": 0,
+          "fn": 116,
+          "precision": 1.0,
+          "recall": 0.7844,
+          "f1": 0.8792
+        }
+      },
+      "false_alerts_per_100_shipments": 0.133,
+      "severity_agreement": 0.9938
+    },
+    {
+      "defect_rate": 0.2,
+      "worlds": 20,
+      "shipments_evaluated": 6000,
+      "overall": {
+        "tp": 3363,
+        "fp": 8,
+        "fn": 1556,
+        "precision": 0.9976,
+        "recall": 0.6837,
+        "f1": 0.8113
+      },
+      "by_type": {
+        "FREIGHT_DELAY": {
+          "tp": 657,
+          "fp": 0,
+          "fn": 162,
+          "precision": 1.0,
+          "recall": 0.8022,
+          "f1": 0.8902
+        },
+        "PORT_CONGESTION": {
+          "tp": 545,
+          "fp": 0,
+          "fn": 249,
+          "precision": 1.0,
+          "recall": 0.6864,
+          "f1": 0.814
+        },
+        "DND_EXPOSURE": {
+          "tp": 545,
+          "fp": 8,
+          "fn": 326,
+          "precision": 0.9855,
+          "recall": 0.6257,
+          "f1": 0.7654
+        },
+        "DATA_MISMATCH": {
+          "tp": 335,
+          "fp": 0,
+          "fn": 169,
+          "precision": 1.0,
+          "recall": 0.6647,
+          "f1": 0.7986
+        },
+        "INVENTORY_RISK": {
+          "tp": 978,
+          "fp": 0,
+          "fn": 415,
+          "precision": 1.0,
+          "recall": 0.7021,
+          "f1": 0.825
+        },
+        "PRODUCTION_DISRUPTION": {
+          "tp": 303,
+          "fp": 0,
+          "fn": 235,
+          "precision": 1.0,
+          "recall": 0.5632,
+          "f1": 0.7206
+        }
+      },
+      "false_alerts_per_100_shipments": 0.133,
+      "severity_agreement": 0.9881
+    }
+  ],
+  "alert_latency": {
+    "shipments": 1000,
+    "repeats": 15,
+    "median_ms": 319.01,
+    "max_ms": 685.96,
+    "min_ms": 246.34
+  },
+  "integration_reliability": {
+    "runs": 200,
+    "completed": 200,
+    "unhandled_errors": 0,
+    "completion_rate": 1.0,
+    "feeds_broken_at_top_level": 488,
+    "feed_status_misreported": 0,
+    "records_quarantined": 1117,
+    "error_samples": []
+  },
+  "independent_user_testing": {
+    "status": "not yet performed",
+    "sessions": 0
+  },
+  "acceptance": [
+    {
+      "criterion": "A1 clean-feed precision",
+      "value": 1.0,
+      "threshold": 1.0,
+      "direction": "min",
+      "passed": true
+    },
+    {
+      "criterion": "A1 clean-feed recall",
+      "value": 1.0,
+      "threshold": 1.0,
+      "direction": "min",
+      "passed": true
+    },
+    {
+      "criterion": "A2 precision at 5% defects",
+      "value": 1.0,
+      "threshold": 0.9,
+      "direction": "min",
+      "passed": true
+    },
+    {
+      "criterion": "A2 recall at 5% defects",
+      "value": 0.9116,
+      "threshold": 0.85,
+      "direction": "min",
+      "passed": true
+    },
+    {
+      "criterion": "A3 false alerts per 100 shipments at 5% defects",
+      "value": 0.0,
+      "threshold": 5.0,
+      "direction": "max",
+      "passed": true
+    },
+    {
+      "criterion": "A4 reliability: completion rate under corrupted feeds",
+      "value": 1.0,
+      "threshold": 1.0,
+      "direction": "min",
+      "passed": true
+    },
+    {
+      "criterion": "A4 reliability: broken feeds misreported",
+      "value": 0.0,
+      "threshold": 0.0,
+      "direction": "max",
+      "passed": true
+    },
+    {
+      "criterion": "A5 median latency, 1,000 shipments (ms)",
+      "value": 319.01,
+      "threshold": 500.0,
+      "direction": "max",
+      "passed": true
+    },
+    {
+      "criterion": "A6 severity agreement at 5% defects",
+      "value": 0.9949,
+      "threshold": 0.95,
+      "direction": "min",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

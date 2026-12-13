@@ -1,0 +1,101 @@
+{
+ "schema": "portwatch.port_risk/v1",
+ "generated_at": "2026-12-12T00:00:00+00:00",
+ "data_label": "synthetic",
+ "ports": [
+  {
+   "port_code": "USLAX",
+   "port_name": "Los Angeles",
+   "period": "2026-12",
+   "risk_score": 0.06,
+   "risk_level": "low",
+   "alert": false,
+   "drivers": []
+  },
+  {
+   "port_code": "USLGB",
+   "port_name": "Long Beach",
+   "period": "2026-12",
+   "risk_score": 0.145,
+   "risk_level": "low",
+   "alert": false,
+   "drivers": []
+  },
+  {
+   "port_code": "USNYC",
+   "port_name": "New York / New Jersey",
+   "period": "2026-12",
+   "risk_score": 0.226,
+   "risk_level": "low",
+   "alert": false,
+   "drivers": []
+  },
+  {
+   "port_code": "USSAV",
+   "port_name": "Savannah",
+   "period": "2026-12",
+   "risk_score": 0.663,
+   "risk_level": "high",
+   "alert": true,
+   "drivers": [
+    "synthetic demo signal"
+   ]
+  },
+  {
+   "port_code": "USHOU",
+   "port_name": "Houston",
+   "period": "2026-12",
+   "risk_score": 0.231,
+   "risk_level": "low",
+   "alert": false,
+   "drivers": []
+  },
+  {
+   "port_code": "USSEA",
+   "port_name": "Seattle",
+   "period": "2026-12",
+   "risk_score": 0.339,
+   "risk_level": "moderate",
+   "alert": false,
+   "drivers": []
+  },
+  {
+   "port_code": "USTIW",
+   "port_name": "Tacoma",
+   "period": "2026-12",
+   "risk_score": 0.61,
+   "risk_level": "high",
+   "alert": true,
+   "drivers": [
+    "synthetic demo signal"
+   ]
+  },
+  {
+   "port_code": "USOAK",
+   "port_name": "Oakland",
+   "period": "2026-12",
+   "risk_score": 0.078,
+   "risk_level": "low",
+   "alert": false,
+   "drivers": []
+  },
+  {
+   "port_code": "USCHS",
+   "port_name": "Charleston",
+   "period": "2026-12",
+   "risk_score": 0.427,
+   "risk_level": "moderate",
+   "alert": false,
+   "drivers": []
+  },
+  {
+   "port_code": "USORF",
+   "port_name": "Norfolk",
+   "period": "2026-12",
+   "risk_score": 0.531,
+   "risk_level": "moderate",
+   "alert": false,
+   "drivers": []
+  }
+ ]
+}

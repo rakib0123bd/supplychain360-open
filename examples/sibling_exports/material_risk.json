@@ -1,0 +1,833 @@
+{
+  "schema": "inventoryshield.material_risk/v1",
+  "generated_at": "2026-12-13T03:28:11+00:00",
+  "as_of": "2026-12-01",
+  "data_label": "synthetic",
+  "materials": [
+    {
+      "sku": "SKU-0001",
+      "description": "Coated fastener kit (synthetic)",
+      "on_hand": 4743.0,
+      "safety_stock": 743.0,
+      "days_of_cover": 13.26,
+      "projected_stockout_date": "2026-12-15",
+      "stockout_probability": 0.922,
+      "risk_level": "critical",
+      "affected_po_numbers": [
+        "PO-10001",
+        "PO-10002"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000001",
+        "SHP-000002"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A",
+        "LINE-B"
+      ]
+    },
+    {
+      "sku": "SKU-0002",
+      "description": "Standard resin (synthetic)",
+      "on_hand": 3668.0,
+      "safety_stock": 325.0,
+      "days_of_cover": 30.05,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.066,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10008"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000008"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0003",
+      "description": "Compact bearing (synthetic)",
+      "on_hand": 2773.0,
+      "safety_stock": 2536.0,
+      "days_of_cover": 5.36,
+      "projected_stockout_date": "2026-12-07",
+      "stockout_probability": 0.532,
+      "risk_level": "high",
+      "affected_po_numbers": [
+        "PO-10011",
+        "PO-10012",
+        "PO-10013"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000011",
+        "SHP-000012",
+        "SHP-000013",
+        "SHP-000014"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A",
+        "LINE-B"
+      ]
+    },
+    {
+      "sku": "SKU-0004",
+      "description": "Heavy-duty shaft (synthetic)",
+      "on_hand": 2080.0,
+      "safety_stock": 595.0,
+      "days_of_cover": 16.9,
+      "projected_stockout_date": "2026-12-17",
+      "stockout_probability": 0.644,
+      "risk_level": "high",
+      "affected_po_numbers": [
+        "PO-10017"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000020"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A"
+      ]
+    },
+    {
+      "sku": "SKU-0005",
+      "description": "Coated shaft (synthetic)",
+      "on_hand": 9367.0,
+      "safety_stock": 1940.0,
+      "days_of_cover": 23.92,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.0,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10021",
+        "PO-10022"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000024",
+        "SHP-000025"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0006",
+      "description": "Heavy-duty fastener kit (synthetic)",
+      "on_hand": 1482.0,
+      "safety_stock": 590.0,
+      "days_of_cover": 8.22,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.338,
+      "risk_level": "moderate",
+      "affected_po_numbers": [
+        "PO-10026",
+        "PO-10027"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000029",
+        "SHP-000030"
+      ],
+      "production_lines_at_risk": [
+        "LINE-B",
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0007",
+      "description": "Coated housing (synthetic)",
+      "on_hand": 975.0,
+      "safety_stock": 1018.0,
+      "days_of_cover": 5.32,
+      "projected_stockout_date": "2026-12-08",
+      "stockout_probability": 0.934,
+      "risk_level": "critical",
+      "affected_po_numbers": [
+        "PO-10032",
+        "PO-10033",
+        "PO-10034"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000036",
+        "SHP-000037",
+        "SHP-000038",
+        "SHP-000039"
+      ],
+      "production_lines_at_risk": [
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0008",
+      "description": "Precision sensor (synthetic)",
+      "on_hand": 1474.0,
+      "safety_stock": 819.0,
+      "days_of_cover": 7.87,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.332,
+      "risk_level": "moderate",
+      "affected_po_numbers": [
+        "PO-10041",
+        "PO-10042"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000047",
+        "SHP-000048"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A",
+        "LINE-B"
+      ]
+    },
+    {
+      "sku": "SKU-0009",
+      "description": "Coated bracket (synthetic)",
+      "on_hand": 9146.0,
+      "safety_stock": 770.0,
+      "days_of_cover": 29.73,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.0,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10046",
+        "PO-10047"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000052",
+        "SHP-000053"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0010",
+      "description": "Heavy-duty fastener kit (synthetic)",
+      "on_hand": 1087.0,
+      "safety_stock": 657.0,
+      "days_of_cover": 4.26,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.168,
+      "risk_level": "moderate",
+      "affected_po_numbers": [
+        "PO-10054",
+        "PO-10055"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000060",
+        "SHP-000061",
+        "SHP-000062"
+      ],
+      "production_lines_at_risk": [
+        "LINE-B"
+      ]
+    },
+    {
+      "sku": "SKU-0011",
+      "description": "Heavy-duty steel coil (synthetic)",
+      "on_hand": 3167.0,
+      "safety_stock": 1630.0,
+      "days_of_cover": 9.27,
+      "projected_stockout_date": "2026-12-10",
+      "stockout_probability": 0.582,
+      "risk_level": "high",
+      "affected_po_numbers": [
+        "PO-10059",
+        "PO-10060"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000066",
+        "SHP-000067"
+      ],
+      "production_lines_at_risk": [
+        "LINE-B",
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0012",
+      "description": "Standard steel coil (synthetic)",
+      "on_hand": 600.0,
+      "safety_stock": 331.0,
+      "days_of_cover": 4.88,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.23,
+      "risk_level": "moderate",
+      "affected_po_numbers": [
+        "PO-10063",
+        "PO-10064"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000070",
+        "SHP-000071"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A"
+      ]
+    },
+    {
+      "sku": "SKU-0013",
+      "description": "Heavy-duty seal (synthetic)",
+      "on_hand": 335.0,
+      "safety_stock": 190.0,
+      "days_of_cover": 7.09,
+      "projected_stockout_date": "2026-12-09",
+      "stockout_probability": 0.598,
+      "risk_level": "high",
+      "affected_po_numbers": [
+        "PO-10068",
+        "PO-10069"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000076",
+        "SHP-000077",
+        "SHP-000078"
+      ],
+      "production_lines_at_risk": [
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0014",
+      "description": "Heavy-duty harness (synthetic)",
+      "on_hand": 5049.0,
+      "safety_stock": 1410.0,
+      "days_of_cover": 21.36,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.002,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10073"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000082"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0015",
+      "description": "Coated resin (synthetic)",
+      "on_hand": 5462.0,
+      "safety_stock": 1023.0,
+      "days_of_cover": 10.77,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.428,
+      "risk_level": "high",
+      "affected_po_numbers": [
+        "PO-10077",
+        "PO-10078"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000086",
+        "SHP-000087",
+        "SHP-000088"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A",
+        "LINE-B"
+      ]
+    },
+    {
+      "sku": "SKU-0016",
+      "description": "Standard resin (synthetic)",
+      "on_hand": 6636.0,
+      "safety_stock": 688.0,
+      "days_of_cover": 19.94,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.128,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10082"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000092"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0017",
+      "description": "Coated controller board (synthetic)",
+      "on_hand": 11108.0,
+      "safety_stock": 3232.0,
+      "days_of_cover": 20.52,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.0,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10087",
+        "PO-10088"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000097",
+        "SHP-000098",
+        "SHP-000099"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0018",
+      "description": "Compact casting (synthetic)",
+      "on_hand": 12528.0,
+      "safety_stock": 1956.0,
+      "days_of_cover": 27.78,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.048,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10091"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000103"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0019",
+      "description": "Precision bearing (synthetic)",
+      "on_hand": 1618.0,
+      "safety_stock": 982.0,
+      "days_of_cover": 4.13,
+      "projected_stockout_date": "2026-12-07",
+      "stockout_probability": 0.694,
+      "risk_level": "high",
+      "affected_po_numbers": [
+        "PO-10097",
+        "PO-10098"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000109",
+        "SHP-000110"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A",
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0020",
+      "description": "Coated gasket (synthetic)",
+      "on_hand": 2637.0,
+      "safety_stock": 528.0,
+      "days_of_cover": 27.89,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.372,
+      "risk_level": "moderate",
+      "affected_po_numbers": [
+        "PO-10103"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000116"
+      ],
+      "production_lines_at_risk": [
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0021",
+      "description": "Coated valve (synthetic)",
+      "on_hand": 7101.0,
+      "safety_stock": 1838.0,
+      "days_of_cover": 21.34,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.088,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10109",
+        "PO-10110"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000122",
+        "SHP-000123"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0022",
+      "description": "Heavy-duty housing (synthetic)",
+      "on_hand": 3784.0,
+      "safety_stock": 1833.0,
+      "days_of_cover": 8.56,
+      "projected_stockout_date": "2026-12-09",
+      "stockout_probability": 0.646,
+      "risk_level": "high",
+      "affected_po_numbers": [
+        "PO-10116",
+        "PO-10117",
+        "PO-10118"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000129",
+        "SHP-000130",
+        "SHP-000131"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A"
+      ]
+    },
+    {
+      "sku": "SKU-0023",
+      "description": "Coated housing (synthetic)",
+      "on_hand": 4695.0,
+      "safety_stock": 822.0,
+      "days_of_cover": 25.64,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.0,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10124"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000139"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0024",
+      "description": "Heavy-duty shaft (synthetic)",
+      "on_hand": 10529.0,
+      "safety_stock": 1165.0,
+      "days_of_cover": 27.95,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.02,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10128"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000143"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0025",
+      "description": "Compact steel coil (synthetic)",
+      "on_hand": 4072.0,
+      "safety_stock": 806.0,
+      "days_of_cover": 11.12,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.082,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10136",
+        "PO-10137",
+        "PO-10138",
+        "PO-10139"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000151",
+        "SHP-000152",
+        "SHP-000153",
+        "SHP-000154",
+        "SHP-000155",
+        "SHP-000156",
+        "SHP-000157"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0026",
+      "description": "Compact valve (synthetic)",
+      "on_hand": 16088.0,
+      "safety_stock": 2370.0,
+      "days_of_cover": 29.73,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.302,
+      "risk_level": "moderate",
+      "affected_po_numbers": [
+        "PO-10146"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000167"
+      ],
+      "production_lines_at_risk": [
+        "LINE-B",
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0027",
+      "description": "Precision shaft (synthetic)",
+      "on_hand": 1051.0,
+      "safety_stock": 200.0,
+      "days_of_cover": 16.72,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.03,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10152"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000174"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0028",
+      "description": "Compact steel coil (synthetic)",
+      "on_hand": 2572.0,
+      "safety_stock": 573.0,
+      "days_of_cover": 20.9,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.01,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10156",
+        "PO-10157",
+        "PO-10158"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000178",
+        "SHP-000179",
+        "SHP-000180"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0029",
+      "description": "Coated housing (synthetic)",
+      "on_hand": 9713.0,
+      "safety_stock": 1644.0,
+      "days_of_cover": 31.57,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.0,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10164",
+        "PO-10165"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000187",
+        "SHP-000188",
+        "SHP-000189"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0030",
+      "description": "Heavy-duty motor (synthetic)",
+      "on_hand": 3338.0,
+      "safety_stock": 490.0,
+      "days_of_cover": 14.12,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.054,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10173",
+        "PO-10174",
+        "PO-10175"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000199",
+        "SHP-000200",
+        "SHP-000201",
+        "SHP-000202"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0031",
+      "description": "Compact controller board (synthetic)",
+      "on_hand": 5346.0,
+      "safety_stock": 875.0,
+      "days_of_cover": 26.77,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.232,
+      "risk_level": "moderate",
+      "affected_po_numbers": [
+        "PO-10181"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000210"
+      ],
+      "production_lines_at_risk": [
+        "LINE-B"
+      ]
+    },
+    {
+      "sku": "SKU-0032",
+      "description": "Precision bracket (synthetic)",
+      "on_hand": 5711.0,
+      "safety_stock": 1293.0,
+      "days_of_cover": 12.91,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.002,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10185",
+        "PO-10186"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000215",
+        "SHP-000216"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0033",
+      "description": "Compact seal (synthetic)",
+      "on_hand": 19759.0,
+      "safety_stock": 4117.0,
+      "days_of_cover": 26.38,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.16,
+      "risk_level": "moderate",
+      "affected_po_numbers": [
+        "PO-10191"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000223"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A",
+        "LINE-B"
+      ]
+    },
+    {
+      "sku": "SKU-0034",
+      "description": "Standard controller board (synthetic)",
+      "on_hand": 1309.0,
+      "safety_stock": 190.0,
+      "days_of_cover": 20.82,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.004,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10196",
+        "PO-10197"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000228",
+        "SHP-000229",
+        "SHP-000230"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0035",
+      "description": "Heavy-duty motor (synthetic)",
+      "on_hand": 1842.0,
+      "safety_stock": 814.0,
+      "days_of_cover": 10.06,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.442,
+      "risk_level": "high",
+      "affected_po_numbers": [
+        "PO-10202",
+        "PO-10203",
+        "PO-10204"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000235",
+        "SHP-000236",
+        "SHP-000237",
+        "SHP-000238",
+        "SHP-000239"
+      ],
+      "production_lines_at_risk": [
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0036",
+      "description": "Compact housing (synthetic)",
+      "on_hand": 4415.0,
+      "safety_stock": 1193.0,
+      "days_of_cover": 15.59,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.2,
+      "risk_level": "moderate",
+      "affected_po_numbers": [
+        "PO-10211",
+        "PO-10212"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000248",
+        "SHP-000249"
+      ],
+      "production_lines_at_risk": [
+        "LINE-B",
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0037",
+      "description": "Precision housing (synthetic)",
+      "on_hand": 4840.0,
+      "safety_stock": 1346.0,
+      "days_of_cover": 12.89,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.026,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10215",
+        "PO-10216"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000252",
+        "SHP-000253"
+      ],
+      "production_lines_at_risk": []
+    },
+    {
+      "sku": "SKU-0038",
+      "description": "Precision connector (synthetic)",
+      "on_hand": 1211.0,
+      "safety_stock": 922.0,
+      "days_of_cover": 6.19,
+      "projected_stockout_date": "2026-12-09",
+      "stockout_probability": 0.542,
+      "risk_level": "high",
+      "affected_po_numbers": [
+        "PO-10220",
+        "PO-10221",
+        "PO-10222",
+        "PO-10223"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000257",
+        "SHP-000258",
+        "SHP-000259",
+        "SHP-000260",
+        "SHP-000261"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A",
+        "LINE-C"
+      ]
+    },
+    {
+      "sku": "SKU-0039",
+      "description": "Compact bearing (synthetic)",
+      "on_hand": 1425.0,
+      "safety_stock": 1445.0,
+      "days_of_cover": 4.83,
+      "projected_stockout_date": "2026-12-07",
+      "stockout_probability": 0.81,
+      "risk_level": "critical",
+      "affected_po_numbers": [
+        "PO-10230",
+        "PO-10231"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000270",
+        "SHP-000271"
+      ],
+      "production_lines_at_risk": [
+        "LINE-A"
+      ]
+    },
+    {
+      "sku": "SKU-0040",
+      "description": "Coated gasket (synthetic)",
+      "on_hand": 5132.0,
+      "safety_stock": 1598.0,
+      "days_of_cover": 13.7,
+      "projected_stockout_date": null,
+      "stockout_probability": 0.062,
+      "risk_level": "low",
+      "affected_po_numbers": [
+        "PO-10236",
+        "PO-10237"
+      ],
+      "affected_shipment_ids": [
+        "SHP-000276",
+        "SHP-000277",
+        "SHP-000278"
+      ],
+      "production_lines_at_risk": []
+    }
+  ]
+}

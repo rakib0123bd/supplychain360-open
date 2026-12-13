@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SupplyChain360: Integrated Freight Visibility and Exception Management Platform"
+type: software
+authors:
+  - family-names: "Hasan"
+    given-names: "Molla Al Rakib"
+version: 0.1.0
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/rakib0123bd/supplychain360-open"
+abstract: >-
+  Open-source supply-chain control tower that combines port congestion risk,
+  detention and demurrage exposure, ERP-TMS reconciliation exceptions and
+  inventory stockout risk into one exception queue with corrective-action
+  recommendations, KPI reporting and a hash-chained shipment event history.
+keywords:
+  - supply chain
+  - logistics
+  - freight visibility
+  - exception management
+  - control tower
+# A DOI will be added here once a release has been archived (for example on Zenodo). None exists yet.

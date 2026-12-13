@@ -1,0 +1,5397 @@
+{
+ "schema": "supplychain360.shipments/v1",
+ "generated_at": "2026-12-12T00:00:00+00:00",
+ "data_label": "synthetic",
+ "shipments": [
+  {
+   "shipment_id": "SHP-000001",
+   "po_number": "PO-10001",
+   "container_id": "DEMU1908875",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0036",
+    "SKU-0039"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-14",
+   "current_eta": "2026-12-25",
+   "planned_delivery": "2026-12-18",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000002",
+   "po_number": "PO-10002",
+   "container_id": "DEMU1721936",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USSAV",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0024",
+    "SKU-0034",
+    "SKU-0038"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000003",
+   "po_number": "PO-10003",
+   "container_id": "DEMU1308140",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0022",
+    "SKU-0039"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-19",
+   "current_eta": "2026-12-19",
+   "planned_delivery": "2026-12-23",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000004",
+   "po_number": "PO-10004",
+   "container_id": "DEMU5779609",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0034"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-02",
+   "current_eta": "2027-01-05",
+   "planned_delivery": "2027-01-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000005",
+   "po_number": "PO-10005",
+   "container_id": "DEMU5165125",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0005",
+    "SKU-0015",
+    "SKU-0028"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000006",
+   "po_number": "PO-10006",
+   "container_id": "DEMU1492819",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0012"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-21",
+   "current_eta": "2026-12-21",
+   "planned_delivery": "2026-12-25",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000007",
+   "po_number": "PO-10007",
+   "container_id": "DEMU5936509",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USLAX",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0001",
+    "SKU-0019",
+    "SKU-0023"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-10",
+   "current_eta": "2026-11-10",
+   "planned_delivery": "2026-11-14",
+   "delivered_date": "2026-11-14"
+  },
+  {
+   "shipment_id": "SHP-000008",
+   "po_number": "PO-10008",
+   "container_id": "DEMU2100533",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USCHS",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0010",
+    "SKU-0029"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-27",
+   "current_eta": "2026-11-27",
+   "planned_delivery": "2026-12-01",
+   "delivered_date": "2026-12-01"
+  },
+  {
+   "shipment_id": "SHP-000009",
+   "po_number": "PO-10009",
+   "container_id": "DEMU2664743",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0018"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-12",
+   "current_eta": "2026-11-17",
+   "planned_delivery": "2026-11-16",
+   "delivered_date": "2026-11-21"
+  },
+  {
+   "shipment_id": "SHP-000010",
+   "po_number": "PO-10010",
+   "container_id": "DEMU1218342",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USNYC",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0012"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000011",
+   "po_number": "PO-10011",
+   "container_id": "DEMU1482736",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USHOU",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0028",
+    "SKU-0035",
+    "SKU-0038"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-02",
+   "current_eta": "2027-01-02",
+   "planned_delivery": "2027-01-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000012",
+   "po_number": "PO-10012",
+   "container_id": "DEMU1888321",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0002",
+    "SKU-0024",
+    "SKU-0039"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-03",
+   "current_eta": "2026-11-03",
+   "planned_delivery": "2026-11-07",
+   "delivered_date": "2026-11-07"
+  },
+  {
+   "shipment_id": "SHP-000013",
+   "po_number": "PO-10013",
+   "container_id": "DEMU1603962",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USORF",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0006",
+    "SKU-0039",
+    "SKU-0040"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000014",
+   "po_number": "PO-10014",
+   "container_id": "DEMU9985359",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0002",
+    "SKU-0005"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-04",
+   "current_eta": "2026-11-04",
+   "planned_delivery": "2026-11-08",
+   "delivered_date": "2026-11-08"
+  },
+  {
+   "shipment_id": "SHP-000015",
+   "po_number": "PO-10015",
+   "container_id": "DEMU4880846",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0009",
+    "SKU-0013"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-24",
+   "current_eta": "2026-12-25",
+   "planned_delivery": "2026-12-28",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000016",
+   "po_number": "PO-10016",
+   "container_id": "DEMU4366847",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USLAX",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0006",
+    "SKU-0016"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-29",
+   "current_eta": "2026-12-29",
+   "planned_delivery": "2027-01-02",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000017",
+   "po_number": "PO-10017",
+   "container_id": "DEMU8978873",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0015",
+    "SKU-0039"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-18",
+   "current_eta": "2026-11-18",
+   "planned_delivery": "2026-11-22",
+   "delivered_date": "2026-11-22"
+  },
+  {
+   "shipment_id": "SHP-000018",
+   "po_number": "PO-10018",
+   "container_id": "DEMU1121691",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USNYC",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0002",
+    "SKU-0007"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-09",
+   "current_eta": "2026-11-23",
+   "planned_delivery": "2026-11-13",
+   "delivered_date": "2026-11-27"
+  },
+  {
+   "shipment_id": "SHP-000019",
+   "po_number": "PO-10019",
+   "container_id": "DEMU8215612",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USORF",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0006"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-09",
+   "current_eta": "2026-11-09",
+   "planned_delivery": "2026-11-13",
+   "delivered_date": "2026-11-13"
+  },
+  {
+   "shipment_id": "SHP-000020",
+   "po_number": "PO-10020",
+   "container_id": "DEMU6527689",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0004",
+    "SKU-0021"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000021",
+   "po_number": "PO-10021",
+   "container_id": "DEMU7456917",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLGB",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0035"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-02",
+   "current_eta": "2026-12-02",
+   "planned_delivery": "2026-12-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000022",
+   "po_number": "PO-10022",
+   "container_id": "DEMU9428008",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USSEA",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0030"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-29",
+   "current_eta": "2027-01-12",
+   "planned_delivery": "2027-01-02",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000023",
+   "po_number": "PO-10023",
+   "container_id": "DEMU1704979",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSAV",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0010"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-14",
+   "current_eta": "2026-11-14",
+   "planned_delivery": "2026-11-18",
+   "delivered_date": "2026-11-18"
+  },
+  {
+   "shipment_id": "SHP-000024",
+   "po_number": "PO-10024",
+   "container_id": "DEMU7533353",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0009",
+    "SKU-0023",
+    "SKU-0033"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000025",
+   "po_number": "PO-10025",
+   "container_id": "DEMU3878029",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USORF",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0020"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-31",
+   "current_eta": "2027-01-02",
+   "planned_delivery": "2027-01-04",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000026",
+   "po_number": "PO-10026",
+   "container_id": "DEMU5576954",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0010",
+    "SKU-0034"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-22",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000027",
+   "po_number": "PO-10027",
+   "container_id": "DEMU5673918",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0002",
+    "SKU-0038"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-12",
+   "current_eta": "2026-12-12",
+   "planned_delivery": "2026-12-16",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000028",
+   "po_number": "PO-10028",
+   "container_id": "DEMU4402730",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USNYC",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0001",
+    "SKU-0028",
+    "SKU-0037"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-10",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000029",
+   "po_number": "PO-10029",
+   "container_id": "DEMU4199890",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0007",
+    "SKU-0011",
+    "SKU-0038"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-02",
+   "current_eta": "2027-01-06",
+   "planned_delivery": "2027-01-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000030",
+   "po_number": "PO-10030",
+   "container_id": "DEMU1202095",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USCHS",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0015",
+    "SKU-0022",
+    "SKU-0035"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000031",
+   "po_number": "PO-10031",
+   "container_id": "DEMU5756647",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USSAV",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0009",
+    "SKU-0020",
+    "SKU-0022"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-23",
+   "current_eta": "2026-12-23",
+   "planned_delivery": "2026-12-27",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000032",
+   "po_number": "PO-10032",
+   "container_id": "DEMU1703254",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USOAK",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0010",
+    "SKU-0012"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000033",
+   "po_number": "PO-10033",
+   "container_id": "DEMU9083506",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0007",
+    "SKU-0012",
+    "SKU-0040"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-26",
+   "current_eta": "2026-12-26",
+   "planned_delivery": "2026-12-30",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000034",
+   "po_number": "PO-10034",
+   "container_id": "DEMU1984059",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USSEA",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0020",
+    "SKU-0030",
+    "SKU-0034"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-19",
+   "current_eta": "2026-12-19",
+   "planned_delivery": "2026-12-23",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000035",
+   "po_number": "PO-10035",
+   "container_id": "DEMU1194144",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USHOU",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0027"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-11",
+   "current_eta": "2026-12-11",
+   "planned_delivery": "2026-12-15",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000036",
+   "po_number": "PO-10036",
+   "container_id": "DEMU2494285",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USLAX",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0014"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-21",
+   "current_eta": "2026-11-21",
+   "planned_delivery": "2026-11-25",
+   "delivered_date": "2026-11-25"
+  },
+  {
+   "shipment_id": "SHP-000037",
+   "po_number": "PO-10037",
+   "container_id": "DEMU8151122",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USLGB",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0004"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-26",
+   "current_eta": "2026-12-26",
+   "planned_delivery": "2026-12-30",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000038",
+   "po_number": "PO-10038",
+   "container_id": "DEMU7857423",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USSEA",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0011"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-29",
+   "current_eta": "2026-12-29",
+   "planned_delivery": "2027-01-02",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000039",
+   "po_number": "PO-10039",
+   "container_id": "DEMU1955637",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USCHS",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0015",
+    "SKU-0027"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-28",
+   "current_eta": "2026-11-28",
+   "planned_delivery": "2026-12-02",
+   "delivered_date": "2026-12-02"
+  },
+  {
+   "shipment_id": "SHP-000040",
+   "po_number": "PO-10040",
+   "container_id": "DEMU2071902",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0008",
+    "SKU-0021",
+    "SKU-0028"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000041",
+   "po_number": "PO-10041",
+   "container_id": "DEMU5061643",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0001",
+    "SKU-0034"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000042",
+   "po_number": "PO-10042",
+   "container_id": "DEMU2240200",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USHOU",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0010",
+    "SKU-0020",
+    "SKU-0034"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-18",
+   "current_eta": "2026-12-18",
+   "planned_delivery": "2026-12-22",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000043",
+   "po_number": "PO-10043",
+   "container_id": "DEMU6268121",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0004",
+    "SKU-0030",
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-02",
+   "current_eta": "2027-01-08",
+   "planned_delivery": "2027-01-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000044",
+   "po_number": "PO-10044",
+   "container_id": "DEMU3728679",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0010",
+    "SKU-0035",
+    "SKU-0040"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000045",
+   "po_number": "PO-10045",
+   "container_id": "DEMU8347742",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USCHS",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0006",
+    "SKU-0037",
+    "SKU-0038"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-16",
+   "current_eta": "2026-11-16",
+   "planned_delivery": "2026-11-20",
+   "delivered_date": "2026-11-20"
+  },
+  {
+   "shipment_id": "SHP-000046",
+   "po_number": "PO-10046",
+   "container_id": "DEMU9695967",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USSEA",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0012",
+    "SKU-0021"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000047",
+   "po_number": "PO-10047",
+   "container_id": "DEMU5290525",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSEA",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0004",
+    "SKU-0039"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-11",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000048",
+   "po_number": "PO-10048",
+   "container_id": "DEMU4509657",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USTIW",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0008"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-14",
+   "current_eta": "2026-12-14",
+   "planned_delivery": "2026-12-18",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000049",
+   "po_number": "PO-10049",
+   "container_id": "DEMU1897099",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0006",
+    "SKU-0011"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-22",
+   "current_eta": "2026-12-22",
+   "planned_delivery": "2026-12-26",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000050",
+   "po_number": "PO-10050",
+   "container_id": "DEMU4740347",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USHOU",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0013"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-10",
+   "current_eta": "2026-12-10",
+   "planned_delivery": "2026-12-14",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000051",
+   "po_number": "PO-10051",
+   "container_id": "DEMU5475545",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0012"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-21",
+   "current_eta": "2026-12-21",
+   "planned_delivery": "2026-12-25",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000052",
+   "po_number": "PO-10052",
+   "container_id": "DEMU6574084",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0015"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-09",
+   "current_eta": "2026-11-13",
+   "planned_delivery": "2026-11-13",
+   "delivered_date": "2026-11-17"
+  },
+  {
+   "shipment_id": "SHP-000053",
+   "po_number": "PO-10053",
+   "container_id": "DEMU8785694",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USLGB",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0015",
+    "SKU-0029"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-24",
+   "current_eta": "2026-12-24",
+   "planned_delivery": "2026-12-28",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000054",
+   "po_number": "PO-10054",
+   "container_id": "DEMU4465560",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0011",
+    "SKU-0040"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-22",
+   "current_eta": "2026-12-22",
+   "planned_delivery": "2026-12-26",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000055",
+   "po_number": "PO-10055",
+   "container_id": "DEMU2207018",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USLAX",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0009",
+    "SKU-0026",
+    "SKU-0027"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-23",
+   "current_eta": "2026-11-23",
+   "planned_delivery": "2026-11-27",
+   "delivered_date": "2026-11-27"
+  },
+  {
+   "shipment_id": "SHP-000056",
+   "po_number": "PO-10056",
+   "container_id": "DEMU1125104",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0007",
+    "SKU-0037"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-21",
+   "current_eta": "2026-12-21",
+   "planned_delivery": "2026-12-25",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000057",
+   "po_number": "PO-10057",
+   "container_id": "DEMU3753179",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USSEA",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0002",
+    "SKU-0016",
+    "SKU-0022"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-19",
+   "current_eta": "2026-12-22",
+   "planned_delivery": "2026-12-23",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000058",
+   "po_number": "PO-10058",
+   "container_id": "DEMU1875412",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0013",
+    "SKU-0020",
+    "SKU-0035"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000059",
+   "po_number": "PO-10059",
+   "container_id": "DEMU1624708",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0012",
+    "SKU-0037"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-14",
+   "current_eta": "2026-11-14",
+   "planned_delivery": "2026-11-18",
+   "delivered_date": "2026-11-18"
+  },
+  {
+   "shipment_id": "SHP-000060",
+   "po_number": "PO-10060",
+   "container_id": "DEMU1978484",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USHOU",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0024"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-10",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000061",
+   "po_number": "PO-10061",
+   "container_id": "DEMU1889521",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0001",
+    "SKU-0023"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000062",
+   "po_number": "PO-10062",
+   "container_id": "DEMU8755557",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0029",
+    "SKU-0039"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-30",
+   "current_eta": "2026-12-30",
+   "planned_delivery": "2027-01-03",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000063",
+   "po_number": "PO-10063",
+   "container_id": "DEMU4486373",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0029"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-11-30",
+   "current_eta": "2026-11-30",
+   "planned_delivery": "2026-12-04",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000064",
+   "po_number": "PO-10064",
+   "container_id": "DEMU3268982",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0024"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-02",
+   "current_eta": "2026-12-02",
+   "planned_delivery": "2026-12-06",
+   "delivered_date": "2026-12-06"
+  },
+  {
+   "shipment_id": "SHP-000065",
+   "po_number": "PO-10065",
+   "container_id": "DEMU4653682",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0026",
+    "SKU-0033"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-09",
+   "current_eta": "2026-11-09",
+   "planned_delivery": "2026-11-13",
+   "delivered_date": "2026-11-13"
+  },
+  {
+   "shipment_id": "SHP-000066",
+   "po_number": "PO-10066",
+   "container_id": "DEMU2128429",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USLAX",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0024",
+    "SKU-0027"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-11-30",
+   "current_eta": "2026-11-30",
+   "planned_delivery": "2026-12-04",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000067",
+   "po_number": "PO-10067",
+   "container_id": "DEMU5434741",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0002",
+    "SKU-0015"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000068",
+   "po_number": "PO-10068",
+   "container_id": "DEMU9666382",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0016",
+    "SKU-0023"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-29",
+   "current_eta": "2026-11-29",
+   "planned_delivery": "2026-12-03",
+   "delivered_date": "2026-12-03"
+  },
+  {
+   "shipment_id": "SHP-000069",
+   "po_number": "PO-10069",
+   "container_id": "DEMU5916316",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSEA",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0002",
+    "SKU-0027",
+    "SKU-0036"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-12",
+   "current_eta": "2026-11-12",
+   "planned_delivery": "2026-11-16",
+   "delivered_date": "2026-11-16"
+  },
+  {
+   "shipment_id": "SHP-000070",
+   "po_number": "PO-10070",
+   "container_id": "DEMU2056558",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0027",
+    "SKU-0031"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-10",
+   "current_eta": "2026-11-21",
+   "planned_delivery": "2026-11-14",
+   "delivered_date": "2026-11-25"
+  },
+  {
+   "shipment_id": "SHP-000071",
+   "po_number": "PO-10071",
+   "container_id": "DEMU2130227",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0020",
+    "SKU-0038"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-16",
+   "current_eta": "2026-11-17",
+   "planned_delivery": "2026-11-20",
+   "delivered_date": "2026-11-21"
+  },
+  {
+   "shipment_id": "SHP-000072",
+   "po_number": "PO-10072",
+   "container_id": "DEMU6727577",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0004"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-24",
+   "current_eta": "2026-12-24",
+   "planned_delivery": "2026-12-28",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000073",
+   "po_number": "PO-10073",
+   "container_id": "DEMU6783603",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USLGB",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0016",
+    "SKU-0037",
+    "SKU-0039"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-26",
+   "current_eta": "2026-11-28",
+   "planned_delivery": "2026-11-30",
+   "delivered_date": "2026-12-02"
+  },
+  {
+   "shipment_id": "SHP-000074",
+   "po_number": "PO-10074",
+   "container_id": "DEMU9400188",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USLAX",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0026"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-19",
+   "current_eta": "2026-12-19",
+   "planned_delivery": "2026-12-23",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000075",
+   "po_number": "PO-10075",
+   "container_id": "DEMU4796012",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0024"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-27",
+   "current_eta": "2027-01-02",
+   "planned_delivery": "2026-12-31",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000076",
+   "po_number": "PO-10076",
+   "container_id": "DEMU6219275",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USLAX",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-18",
+   "current_eta": "2026-12-19",
+   "planned_delivery": "2026-12-22",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000077",
+   "po_number": "PO-10077",
+   "container_id": "DEMU5138858",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-25",
+   "current_eta": "2026-12-26",
+   "planned_delivery": "2026-12-29",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000078",
+   "po_number": "PO-10078",
+   "container_id": "DEMU9399545",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLAX",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0040"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000079",
+   "po_number": "PO-10079",
+   "container_id": "DEMU7601775",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USNYC",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0014",
+    "SKU-0038",
+    "SKU-0039"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-01",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-05",
+   "delivered_date": "2026-12-11"
+  },
+  {
+   "shipment_id": "SHP-000080",
+   "po_number": "PO-10080",
+   "container_id": "DEMU6447706",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLAX",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0002",
+    "SKU-0006"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-15",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000081",
+   "po_number": "PO-10081",
+   "container_id": "DEMU7432548",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USCHS",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0002",
+    "SKU-0005",
+    "SKU-0040"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-19",
+   "current_eta": "2026-11-19",
+   "planned_delivery": "2026-11-23",
+   "delivered_date": "2026-11-23"
+  },
+  {
+   "shipment_id": "SHP-000082",
+   "po_number": "PO-10082",
+   "container_id": "DEMU4346890",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USORF",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0022"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-19",
+   "current_eta": "2026-11-19",
+   "planned_delivery": "2026-11-23",
+   "delivered_date": "2026-11-23"
+  },
+  {
+   "shipment_id": "SHP-000083",
+   "po_number": "PO-10083",
+   "container_id": "DEMU6580571",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USSAV",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0024",
+    "SKU-0027",
+    "SKU-0032"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-05",
+   "current_eta": "2026-12-05",
+   "planned_delivery": "2026-12-09",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000084",
+   "po_number": "PO-10084",
+   "container_id": "DEMU3190748",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USNYC",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0010",
+    "SKU-0032"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-03",
+   "current_eta": "2027-01-03",
+   "planned_delivery": "2027-01-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000085",
+   "po_number": "PO-10085",
+   "container_id": "DEMU2644776",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USHOU",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0002",
+    "SKU-0028"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-11",
+   "current_eta": "2026-12-11",
+   "planned_delivery": "2026-12-15",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000086",
+   "po_number": "PO-10086",
+   "container_id": "DEMU1250410",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSAV",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0019",
+    "SKU-0021",
+    "SKU-0038"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-12",
+   "current_eta": "2026-12-12",
+   "planned_delivery": "2026-12-16",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000087",
+   "po_number": "PO-10087",
+   "container_id": "DEMU8939065",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USCHS",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0020",
+    "SKU-0023",
+    "SKU-0036"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-03",
+   "current_eta": "2027-01-03",
+   "planned_delivery": "2027-01-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000088",
+   "po_number": "PO-10088",
+   "container_id": "DEMU1639793",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0011"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-03",
+   "current_eta": "2026-12-03",
+   "planned_delivery": "2026-12-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000089",
+   "po_number": "PO-10089",
+   "container_id": "DEMU9596656",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USNYC",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0010",
+    "SKU-0012"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-04",
+   "current_eta": "2026-12-04",
+   "planned_delivery": "2026-12-08",
+   "delivered_date": "2026-12-08"
+  },
+  {
+   "shipment_id": "SHP-000090",
+   "po_number": "PO-10090",
+   "container_id": "DEMU9402407",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSAV",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0007",
+    "SKU-0013",
+    "SKU-0022"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-13",
+   "current_eta": "2026-12-13",
+   "planned_delivery": "2026-12-17",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000091",
+   "po_number": "PO-10091",
+   "container_id": "DEMU6204230",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLGB",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0005"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-03",
+   "current_eta": "2026-12-03",
+   "planned_delivery": "2026-12-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000092",
+   "po_number": "PO-10092",
+   "container_id": "DEMU9217606",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0023",
+    "SKU-0028"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-16",
+   "current_eta": "2026-12-16",
+   "planned_delivery": "2026-12-20",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000093",
+   "po_number": "PO-10093",
+   "container_id": "DEMU6524502",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USCHS",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0010",
+    "SKU-0027"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-03",
+   "current_eta": "2027-01-03",
+   "planned_delivery": "2027-01-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000094",
+   "po_number": "PO-10094",
+   "container_id": "DEMU6933347",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0018"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-13",
+   "current_eta": "2026-11-13",
+   "planned_delivery": "2026-11-17",
+   "delivered_date": "2026-11-17"
+  },
+  {
+   "shipment_id": "SHP-000095",
+   "po_number": "PO-10095",
+   "container_id": "DEMU8316026",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-14",
+   "current_eta": "2026-12-14",
+   "planned_delivery": "2026-12-18",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000096",
+   "po_number": "PO-10096",
+   "container_id": "DEMU6954403",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USORF",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0005",
+    "SKU-0015"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-06",
+   "current_eta": "2026-11-13",
+   "planned_delivery": "2026-11-10",
+   "delivered_date": "2026-11-17"
+  },
+  {
+   "shipment_id": "SHP-000097",
+   "po_number": "PO-10097",
+   "container_id": "DEMU7797902",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USORF",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0029",
+    "SKU-0039"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-29",
+   "current_eta": "2026-12-29",
+   "planned_delivery": "2027-01-02",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000098",
+   "po_number": "PO-10098",
+   "container_id": "DEMU7097506",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USNYC",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0022"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-02",
+   "current_eta": "2026-11-06",
+   "planned_delivery": "2026-11-06",
+   "delivered_date": "2026-11-10"
+  },
+  {
+   "shipment_id": "SHP-000099",
+   "po_number": "PO-10099",
+   "container_id": "DEMU4812977",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USORF",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0029"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-02",
+   "current_eta": "2026-12-02",
+   "planned_delivery": "2026-12-06",
+   "delivered_date": "2026-12-06"
+  },
+  {
+   "shipment_id": "SHP-000100",
+   "po_number": "PO-10100",
+   "container_id": "DEMU1175723",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USSAV",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0005",
+    "SKU-0029",
+    "SKU-0035"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-05",
+   "current_eta": "2026-12-05",
+   "planned_delivery": "2026-12-09",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000101",
+   "po_number": "PO-10101",
+   "container_id": "DEMU4288241",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USTIW",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0003",
+    "SKU-0017",
+    "SKU-0028"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-02",
+   "current_eta": "2026-11-02",
+   "planned_delivery": "2026-11-06",
+   "delivered_date": "2026-11-06"
+  },
+  {
+   "shipment_id": "SHP-000102",
+   "po_number": "PO-10102",
+   "container_id": "DEMU3436850",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0027"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-07",
+   "current_eta": "2026-11-07",
+   "planned_delivery": "2026-11-11",
+   "delivered_date": "2026-11-11"
+  },
+  {
+   "shipment_id": "SHP-000103",
+   "po_number": "PO-10103",
+   "container_id": "DEMU2085893",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USSAV",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0025",
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-26",
+   "current_eta": "2026-12-26",
+   "planned_delivery": "2026-12-30",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000104",
+   "po_number": "PO-10104",
+   "container_id": "DEMU7169613",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USTIW",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0020",
+    "SKU-0028",
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-20",
+   "current_eta": "2026-12-20",
+   "planned_delivery": "2026-12-24",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000105",
+   "po_number": "PO-10105",
+   "container_id": "DEMU1906806",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USTIW",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0016"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-03",
+   "current_eta": "2026-12-03",
+   "planned_delivery": "2026-12-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000106",
+   "po_number": "PO-10106",
+   "container_id": "DEMU1705838",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USORF",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0010",
+    "SKU-0011"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-01",
+   "current_eta": "2027-01-01",
+   "planned_delivery": "2027-01-05",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000107",
+   "po_number": "PO-10107",
+   "container_id": "DEMU1820703",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0016",
+    "SKU-0018",
+    "SKU-0020"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000108",
+   "po_number": "PO-10108",
+   "container_id": "DEMU7628526",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0004",
+    "SKU-0019"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-23",
+   "current_eta": "2026-11-23",
+   "planned_delivery": "2026-11-27",
+   "delivered_date": "2026-11-27"
+  },
+  {
+   "shipment_id": "SHP-000109",
+   "po_number": "PO-10109",
+   "container_id": "DEMU4982912",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USLAX",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0008"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-17",
+   "current_eta": "2026-11-17",
+   "planned_delivery": "2026-11-21",
+   "delivered_date": "2026-11-21"
+  },
+  {
+   "shipment_id": "SHP-000110",
+   "po_number": "PO-10110",
+   "container_id": "DEMU3201780",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USTIW",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0021",
+    "SKU-0023"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000111",
+   "po_number": "PO-10111",
+   "container_id": "DEMU2303582",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0025",
+    "SKU-0035"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-16",
+   "current_eta": "2026-12-16",
+   "planned_delivery": "2026-12-20",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000112",
+   "po_number": "PO-10112",
+   "container_id": "DEMU2478836",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USSAV",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0018",
+    "SKU-0022",
+    "SKU-0029"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-14",
+   "current_eta": "2026-12-19",
+   "planned_delivery": "2026-12-18",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000113",
+   "po_number": "PO-10113",
+   "container_id": "DEMU5129436",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USHOU",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0001",
+    "SKU-0020",
+    "SKU-0031"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-18",
+   "current_eta": "2026-12-18",
+   "planned_delivery": "2026-12-22",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000114",
+   "po_number": "PO-10114",
+   "container_id": "DEMU1279338",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSEA",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0038"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000115",
+   "po_number": "PO-10115",
+   "container_id": "DEMU8888804",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USHOU",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0025",
+    "SKU-0029"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000116",
+   "po_number": "PO-10116",
+   "container_id": "DEMU7066030",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0001",
+    "SKU-0006"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-04",
+   "current_eta": "2027-01-04",
+   "planned_delivery": "2027-01-08",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000117",
+   "po_number": "PO-10117",
+   "container_id": "DEMU7547483",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USHOU",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0016"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-14",
+   "current_eta": "2026-12-15",
+   "planned_delivery": "2026-12-18",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000118",
+   "po_number": "PO-10118",
+   "container_id": "DEMU4998447",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USCHS",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0025"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000119",
+   "po_number": "PO-10119",
+   "container_id": "DEMU4963447",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USNYC",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0018",
+    "SKU-0021"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000120",
+   "po_number": "PO-10120",
+   "container_id": "DEMU6916920",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USORF",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0002",
+    "SKU-0010",
+    "SKU-0027"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-02",
+   "current_eta": "2026-11-02",
+   "planned_delivery": "2026-11-06",
+   "delivered_date": "2026-11-06"
+  },
+  {
+   "shipment_id": "SHP-000121",
+   "po_number": "PO-10121",
+   "container_id": "DEMU3374670",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0003",
+    "SKU-0034"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-19",
+   "current_eta": "2026-12-19",
+   "planned_delivery": "2026-12-23",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000122",
+   "po_number": "PO-10122",
+   "container_id": "DEMU1575060",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLAX",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0015"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-29",
+   "current_eta": "2026-11-29",
+   "planned_delivery": "2026-12-03",
+   "delivered_date": "2026-12-03"
+  },
+  {
+   "shipment_id": "SHP-000123",
+   "po_number": "PO-10123",
+   "container_id": "DEMU9706517",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USLGB",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0024"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-22",
+   "current_eta": "2026-12-22",
+   "planned_delivery": "2026-12-26",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000124",
+   "po_number": "PO-10124",
+   "container_id": "DEMU7255382",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSEA",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0006",
+    "SKU-0015"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-24",
+   "current_eta": "2026-12-24",
+   "planned_delivery": "2026-12-28",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000125",
+   "po_number": "PO-10125",
+   "container_id": "DEMU7309865",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USLAX",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0006",
+    "SKU-0015"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-17",
+   "current_eta": "2026-12-01",
+   "planned_delivery": "2026-11-21",
+   "delivered_date": "2026-12-05"
+  },
+  {
+   "shipment_id": "SHP-000126",
+   "po_number": "PO-10126",
+   "container_id": "DEMU9312328",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0006",
+    "SKU-0020"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-19",
+   "current_eta": "2026-12-19",
+   "planned_delivery": "2026-12-23",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000127",
+   "po_number": "PO-10127",
+   "container_id": "DEMU9636165",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USSEA",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0001",
+    "SKU-0031"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-25",
+   "current_eta": "2026-12-26",
+   "planned_delivery": "2026-12-29",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000128",
+   "po_number": "PO-10128",
+   "container_id": "DEMU6187945",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0005",
+    "SKU-0012",
+    "SKU-0033"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-11",
+   "current_eta": "2026-12-11",
+   "planned_delivery": "2026-12-15",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000129",
+   "po_number": "PO-10129",
+   "container_id": "DEMU8814182",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0011",
+    "SKU-0016",
+    "SKU-0035"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-02",
+   "current_eta": "2026-12-02",
+   "planned_delivery": "2026-12-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000130",
+   "po_number": "PO-10130",
+   "container_id": "DEMU4881779",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USHOU",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0002",
+    "SKU-0007"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-04",
+   "current_eta": "2027-01-06",
+   "planned_delivery": "2027-01-08",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000131",
+   "po_number": "PO-10131",
+   "container_id": "DEMU9811824",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USLGB",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0028",
+    "SKU-0035"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-03",
+   "current_eta": "2026-12-03",
+   "planned_delivery": "2026-12-07",
+   "delivered_date": "2026-12-07"
+  },
+  {
+   "shipment_id": "SHP-000132",
+   "po_number": "PO-10132",
+   "container_id": "DEMU5702881",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USOAK",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0016",
+    "SKU-0034"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-10",
+   "current_eta": "2026-12-15",
+   "planned_delivery": "2026-12-14",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000133",
+   "po_number": "PO-10133",
+   "container_id": "DEMU5903488",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0020"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-28",
+   "current_eta": "2026-12-28",
+   "planned_delivery": "2027-01-01",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000134",
+   "po_number": "PO-10134",
+   "container_id": "DEMU8660647",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USSAV",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0003",
+    "SKU-0020"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-11-30",
+   "current_eta": "2026-11-30",
+   "planned_delivery": "2026-12-04",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000135",
+   "po_number": "PO-10135",
+   "container_id": "DEMU6069319",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USORF",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0023",
+    "SKU-0031",
+    "SKU-0036"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-11",
+   "current_eta": "2026-11-11",
+   "planned_delivery": "2026-11-15",
+   "delivered_date": "2026-11-15"
+  },
+  {
+   "shipment_id": "SHP-000136",
+   "po_number": "PO-10136",
+   "container_id": "DEMU4605038",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0032",
+    "SKU-0034"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-02",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000137",
+   "po_number": "PO-10137",
+   "container_id": "DEMU7795940",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USORF",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0031",
+    "SKU-0036"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000138",
+   "po_number": "PO-10138",
+   "container_id": "DEMU3769669",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USHOU",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0027",
+    "SKU-0030"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000139",
+   "po_number": "PO-10139",
+   "container_id": "DEMU9895377",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0015",
+    "SKU-0038"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-02",
+   "current_eta": "2026-12-02",
+   "planned_delivery": "2026-12-06",
+   "delivered_date": "2026-12-06"
+  },
+  {
+   "shipment_id": "SHP-000140",
+   "po_number": "PO-10140",
+   "container_id": "DEMU6484562",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0014",
+    "SKU-0021"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-18",
+   "current_eta": "2026-12-18",
+   "planned_delivery": "2026-12-22",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000141",
+   "po_number": "PO-10141",
+   "container_id": "DEMU3974420",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0018"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-10",
+   "current_eta": "2026-12-10",
+   "planned_delivery": "2026-12-14",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000142",
+   "po_number": "PO-10142",
+   "container_id": "DEMU2769049",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USLAX",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0006",
+    "SKU-0027",
+    "SKU-0037"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-14",
+   "current_eta": "2026-11-17",
+   "planned_delivery": "2026-11-18",
+   "delivered_date": "2026-11-21"
+  },
+  {
+   "shipment_id": "SHP-000143",
+   "po_number": "PO-10143",
+   "container_id": "DEMU1710739",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0009",
+    "SKU-0035"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000144",
+   "po_number": "PO-10144",
+   "container_id": "DEMU9378631",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0012",
+    "SKU-0023",
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-31",
+   "current_eta": "2026-12-31",
+   "planned_delivery": "2027-01-04",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000145",
+   "po_number": "PO-10145",
+   "container_id": "DEMU8585842",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USSAV",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0001",
+    "SKU-0027",
+    "SKU-0030"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-04",
+   "current_eta": "2027-01-04",
+   "planned_delivery": "2027-01-08",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000146",
+   "po_number": "PO-10146",
+   "container_id": "DEMU1978996",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USSAV",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0040"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-03",
+   "current_eta": "2027-01-03",
+   "planned_delivery": "2027-01-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000147",
+   "po_number": "PO-10147",
+   "container_id": "DEMU9116655",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USCHS",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0034"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-26",
+   "current_eta": "2026-12-26",
+   "planned_delivery": "2026-12-30",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000148",
+   "po_number": "PO-10148",
+   "container_id": "DEMU7552682",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0017",
+    "SKU-0032",
+    "SKU-0040"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000149",
+   "po_number": "PO-10149",
+   "container_id": "DEMU4553602",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USLAX",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0034"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-13",
+   "current_eta": "2026-11-13",
+   "planned_delivery": "2026-11-17",
+   "delivered_date": "2026-11-17"
+  },
+  {
+   "shipment_id": "SHP-000150",
+   "po_number": "PO-10150",
+   "container_id": "DEMU4207057",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USCHS",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0022"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-11",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000151",
+   "po_number": "PO-10151",
+   "container_id": "DEMU7813947",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLAX",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0003"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-27",
+   "current_eta": "2026-12-27",
+   "planned_delivery": "2026-12-31",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000152",
+   "po_number": "PO-10152",
+   "container_id": "DEMU3368769",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USOAK",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0022",
+    "SKU-0024",
+    "SKU-0036"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-10",
+   "current_eta": "2026-12-10",
+   "planned_delivery": "2026-12-14",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000153",
+   "po_number": "PO-10153",
+   "container_id": "DEMU6898575",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USSEA",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0030"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-04",
+   "current_eta": "2026-11-04",
+   "planned_delivery": "2026-11-08",
+   "delivered_date": "2026-11-08"
+  },
+  {
+   "shipment_id": "SHP-000154",
+   "po_number": "PO-10154",
+   "container_id": "DEMU5344322",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USLAX",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0020",
+    "SKU-0032"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-03",
+   "current_eta": "2026-12-05",
+   "planned_delivery": "2026-12-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000155",
+   "po_number": "PO-10155",
+   "container_id": "DEMU8173351",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0008"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-06",
+   "current_eta": "2026-11-06",
+   "planned_delivery": "2026-11-10",
+   "delivered_date": "2026-11-10"
+  },
+  {
+   "shipment_id": "SHP-000156",
+   "po_number": "PO-10156",
+   "container_id": "DEMU5847514",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USORF",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0020"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-02",
+   "current_eta": "2026-12-16",
+   "planned_delivery": "2026-12-06",
+   "delivered_date": "2026-12-20"
+  },
+  {
+   "shipment_id": "SHP-000157",
+   "po_number": "PO-10157",
+   "container_id": "DEMU1970413",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0016"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-04",
+   "current_eta": "2026-12-04",
+   "planned_delivery": "2026-12-08",
+   "delivered_date": "2026-12-08"
+  },
+  {
+   "shipment_id": "SHP-000158",
+   "po_number": "PO-10158",
+   "container_id": "DEMU3955049",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USSAV",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0012",
+    "SKU-0023",
+    "SKU-0034"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-10",
+   "current_eta": "2026-12-10",
+   "planned_delivery": "2026-12-14",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000159",
+   "po_number": "PO-10159",
+   "container_id": "DEMU2460421",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USORF",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0005"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-10",
+   "current_eta": "2026-11-10",
+   "planned_delivery": "2026-11-14",
+   "delivered_date": "2026-11-14"
+  },
+  {
+   "shipment_id": "SHP-000160",
+   "po_number": "PO-10160",
+   "container_id": "DEMU9296033",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USSEA",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0024"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-11",
+   "current_eta": "2026-11-11",
+   "planned_delivery": "2026-11-15",
+   "delivered_date": "2026-11-15"
+  },
+  {
+   "shipment_id": "SHP-000161",
+   "po_number": "PO-10161",
+   "container_id": "DEMU2929216",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0001",
+    "SKU-0006"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-14",
+   "current_eta": "2026-12-14",
+   "planned_delivery": "2026-12-18",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000162",
+   "po_number": "PO-10162",
+   "container_id": "DEMU2423395",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USCHS",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0030"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000163",
+   "po_number": "PO-10163",
+   "container_id": "DEMU9210578",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0009",
+    "SKU-0027"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-05",
+   "current_eta": "2027-01-07",
+   "planned_delivery": "2027-01-09",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000164",
+   "po_number": "PO-10164",
+   "container_id": "DEMU5686594",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0017",
+    "SKU-0029",
+    "SKU-0034"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-13",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000165",
+   "po_number": "PO-10165",
+   "container_id": "DEMU2065439",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USHOU",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0029",
+    "SKU-0034",
+    "SKU-0037"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-04",
+   "current_eta": "2026-12-04",
+   "planned_delivery": "2026-12-08",
+   "delivered_date": "2026-12-08"
+  },
+  {
+   "shipment_id": "SHP-000166",
+   "po_number": "PO-10166",
+   "container_id": "DEMU3074122",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0027",
+    "SKU-0032",
+    "SKU-0038"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-17",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000167",
+   "po_number": "PO-10167",
+   "container_id": "DEMU9923690",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0003",
+    "SKU-0028"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-03",
+   "current_eta": "2026-12-03",
+   "planned_delivery": "2026-12-07",
+   "delivered_date": "2026-12-07"
+  },
+  {
+   "shipment_id": "SHP-000168",
+   "po_number": "PO-10168",
+   "container_id": "DEMU2632277",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USORF",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0020"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000169",
+   "po_number": "PO-10169",
+   "container_id": "DEMU6005583",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USLAX",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0001",
+    "SKU-0011",
+    "SKU-0019"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-24",
+   "current_eta": "2026-11-24",
+   "planned_delivery": "2026-11-28",
+   "delivered_date": "2026-11-28"
+  },
+  {
+   "shipment_id": "SHP-000170",
+   "po_number": "PO-10170",
+   "container_id": "DEMU6723598",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USHOU",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0028",
+    "SKU-0036",
+    "SKU-0039"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-05",
+   "current_eta": "2026-12-05",
+   "planned_delivery": "2026-12-09",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000171",
+   "po_number": "PO-10171",
+   "container_id": "DEMU2534785",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USLGB",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0004",
+    "SKU-0024",
+    "SKU-0040"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-03",
+   "current_eta": "2026-12-03",
+   "planned_delivery": "2026-12-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000172",
+   "po_number": "PO-10172",
+   "container_id": "DEMU4904389",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0005"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-25",
+   "current_eta": "2026-12-25",
+   "planned_delivery": "2026-12-29",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000173",
+   "po_number": "PO-10173",
+   "container_id": "DEMU9450958",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLGB",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0005",
+    "SKU-0018"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-20",
+   "current_eta": "2026-11-24",
+   "planned_delivery": "2026-11-24",
+   "delivered_date": "2026-11-28"
+  },
+  {
+   "shipment_id": "SHP-000174",
+   "po_number": "PO-10174",
+   "container_id": "DEMU9713459",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSAV",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0018"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-22",
+   "current_eta": "2026-12-22",
+   "planned_delivery": "2026-12-26",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000175",
+   "po_number": "PO-10175",
+   "container_id": "DEMU2617612",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0011",
+    "SKU-0029",
+    "SKU-0039"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-27",
+   "current_eta": "2026-12-29",
+   "planned_delivery": "2026-12-31",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000176",
+   "po_number": "PO-10176",
+   "container_id": "DEMU5172482",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSEA",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0025",
+    "SKU-0039"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-10",
+   "current_eta": "2026-12-10",
+   "planned_delivery": "2026-12-14",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000177",
+   "po_number": "PO-10177",
+   "container_id": "DEMU8186086",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0002",
+    "SKU-0029"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-28",
+   "current_eta": "2026-11-28",
+   "planned_delivery": "2026-12-02",
+   "delivered_date": "2026-12-02"
+  },
+  {
+   "shipment_id": "SHP-000178",
+   "po_number": "PO-10178",
+   "container_id": "DEMU2040025",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-25",
+   "current_eta": "2026-12-25",
+   "planned_delivery": "2026-12-29",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000179",
+   "po_number": "PO-10179",
+   "container_id": "DEMU8372906",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSEA",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0026"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-20",
+   "current_eta": "2026-11-20",
+   "planned_delivery": "2026-11-24",
+   "delivered_date": "2026-11-24"
+  },
+  {
+   "shipment_id": "SHP-000180",
+   "po_number": "PO-10180",
+   "container_id": "DEMU2610519",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USNYC",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0036"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-18",
+   "current_eta": "2026-12-18",
+   "planned_delivery": "2026-12-22",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000181",
+   "po_number": "PO-10181",
+   "container_id": "DEMU2013478",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0027",
+    "SKU-0030"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-05",
+   "current_eta": "2026-11-10",
+   "planned_delivery": "2026-11-09",
+   "delivered_date": "2026-11-14"
+  },
+  {
+   "shipment_id": "SHP-000182",
+   "po_number": "PO-10182",
+   "container_id": "DEMU9060159",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSEA",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0009",
+    "SKU-0025",
+    "SKU-0034"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-15",
+   "current_eta": "2026-12-15",
+   "planned_delivery": "2026-12-19",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000183",
+   "po_number": "PO-10183",
+   "container_id": "DEMU7843942",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USNYC",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0032"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-01",
+   "current_eta": "2027-01-01",
+   "planned_delivery": "2027-01-05",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000184",
+   "po_number": "PO-10184",
+   "container_id": "DEMU6599999",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USCHS",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0028"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-02",
+   "current_eta": "2026-12-03",
+   "planned_delivery": "2026-12-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000185",
+   "po_number": "PO-10185",
+   "container_id": "DEMU3167911",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USTIW",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0009",
+    "SKU-0021",
+    "SKU-0029"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-16",
+   "current_eta": "2026-11-16",
+   "planned_delivery": "2026-11-20",
+   "delivered_date": "2026-11-20"
+  },
+  {
+   "shipment_id": "SHP-000186",
+   "po_number": "PO-10186",
+   "container_id": "DEMU9776142",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USLGB",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0002",
+    "SKU-0020",
+    "SKU-0025"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-23",
+   "current_eta": "2026-11-23",
+   "planned_delivery": "2026-11-27",
+   "delivered_date": "2026-11-27"
+  },
+  {
+   "shipment_id": "SHP-000187",
+   "po_number": "PO-10187",
+   "container_id": "DEMU4212652",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0025",
+    "SKU-0033",
+    "SKU-0037"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-14",
+   "current_eta": "2026-11-14",
+   "planned_delivery": "2026-11-18",
+   "delivered_date": "2026-11-18"
+  },
+  {
+   "shipment_id": "SHP-000188",
+   "po_number": "PO-10188",
+   "container_id": "DEMU6391976",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USCHS",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0025",
+    "SKU-0037"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-27",
+   "current_eta": "2026-11-27",
+   "planned_delivery": "2026-12-01",
+   "delivered_date": "2026-12-01"
+  },
+  {
+   "shipment_id": "SHP-000189",
+   "po_number": "PO-10189",
+   "container_id": "DEMU8975168",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USORF",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0024"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-04",
+   "current_eta": "2026-12-04",
+   "planned_delivery": "2026-12-08",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000190",
+   "po_number": "PO-10190",
+   "container_id": "DEMU8357913",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0001",
+    "SKU-0015",
+    "SKU-0036"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-25",
+   "current_eta": "2026-11-29",
+   "planned_delivery": "2026-11-29",
+   "delivered_date": "2026-12-03"
+  },
+  {
+   "shipment_id": "SHP-000191",
+   "po_number": "PO-10191",
+   "container_id": "DEMU5702444",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USORF",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0009",
+    "SKU-0031",
+    "SKU-0036"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-13",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000192",
+   "po_number": "PO-10192",
+   "container_id": "DEMU4120637",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSEA",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0010",
+    "SKU-0011",
+    "SKU-0032"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000193",
+   "po_number": "PO-10193",
+   "container_id": "DEMU8891983",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0010",
+    "SKU-0020",
+    "SKU-0023"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-01",
+   "current_eta": "2026-12-01",
+   "planned_delivery": "2026-12-05",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000194",
+   "po_number": "PO-10194",
+   "container_id": "DEMU1288002",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSAV",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0038"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-05",
+   "current_eta": "2027-01-06",
+   "planned_delivery": "2027-01-09",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000195",
+   "po_number": "PO-10195",
+   "container_id": "DEMU1533508",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLAX",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0007"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-18",
+   "current_eta": "2026-11-18",
+   "planned_delivery": "2026-11-22",
+   "delivered_date": "2026-11-22"
+  },
+  {
+   "shipment_id": "SHP-000196",
+   "po_number": "PO-10196",
+   "container_id": "DEMU5895329",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USCHS",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0001",
+    "SKU-0005",
+    "SKU-0013"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-03",
+   "current_eta": "2027-01-03",
+   "planned_delivery": "2027-01-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000197",
+   "po_number": "PO-10197",
+   "container_id": "DEMU8704058",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0011",
+    "SKU-0035"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-13",
+   "current_eta": "2026-11-13",
+   "planned_delivery": "2026-11-17",
+   "delivered_date": "2026-11-17"
+  },
+  {
+   "shipment_id": "SHP-000198",
+   "po_number": "PO-10198",
+   "container_id": "DEMU6482660",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USNYC",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0033",
+    "SKU-0036",
+    "SKU-0037"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-30",
+   "current_eta": "2026-11-30",
+   "planned_delivery": "2026-12-04",
+   "delivered_date": "2026-12-04"
+  },
+  {
+   "shipment_id": "SHP-000199",
+   "po_number": "PO-10199",
+   "container_id": "DEMU2415592",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USLGB",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0018",
+    "SKU-0035"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-20",
+   "current_eta": "2026-11-23",
+   "planned_delivery": "2026-11-24",
+   "delivered_date": "2026-11-27"
+  },
+  {
+   "shipment_id": "SHP-000200",
+   "po_number": "PO-10200",
+   "container_id": "DEMU4094506",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USLAX",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0004",
+    "SKU-0029"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-13",
+   "current_eta": "2026-11-13",
+   "planned_delivery": "2026-11-17",
+   "delivered_date": "2026-11-17"
+  },
+  {
+   "shipment_id": "SHP-000201",
+   "po_number": "PO-10201",
+   "container_id": "DEMU5639996",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USNYC",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0003",
+    "SKU-0009",
+    "SKU-0020"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-30",
+   "current_eta": "2026-11-30",
+   "planned_delivery": "2026-12-04",
+   "delivered_date": "2026-12-04"
+  },
+  {
+   "shipment_id": "SHP-000202",
+   "po_number": "PO-10202",
+   "container_id": "DEMU3000980",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0008"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-10",
+   "current_eta": "2026-12-21",
+   "planned_delivery": "2026-12-14",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000203",
+   "po_number": "PO-10203",
+   "container_id": "DEMU5399237",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USORF",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0029"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-30",
+   "current_eta": "2026-12-30",
+   "planned_delivery": "2027-01-03",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000204",
+   "po_number": "PO-10204",
+   "container_id": "DEMU7007575",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USLGB",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0002",
+    "SKU-0014",
+    "SKU-0029"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000205",
+   "po_number": "PO-10205",
+   "container_id": "DEMU8297580",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USORF",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0027",
+    "SKU-0033"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-04",
+   "current_eta": "2026-11-07",
+   "planned_delivery": "2026-11-08",
+   "delivered_date": "2026-11-11"
+  },
+  {
+   "shipment_id": "SHP-000206",
+   "po_number": "PO-10206",
+   "container_id": "DEMU1455416",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USORF",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0021"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-17",
+   "current_eta": "2026-11-17",
+   "planned_delivery": "2026-11-21",
+   "delivered_date": "2026-11-21"
+  },
+  {
+   "shipment_id": "SHP-000207",
+   "po_number": "PO-10207",
+   "container_id": "DEMU3264891",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USNYC",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0007",
+    "SKU-0012",
+    "SKU-0019"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-02",
+   "current_eta": "2026-11-02",
+   "planned_delivery": "2026-11-06",
+   "delivered_date": "2026-11-06"
+  },
+  {
+   "shipment_id": "SHP-000208",
+   "po_number": "PO-10208",
+   "container_id": "DEMU3651067",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USORF",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0003",
+    "SKU-0018",
+    "SKU-0036"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-28",
+   "current_eta": "2026-11-28",
+   "planned_delivery": "2026-12-02",
+   "delivered_date": "2026-12-02"
+  },
+  {
+   "shipment_id": "SHP-000209",
+   "po_number": "PO-10209",
+   "container_id": "DEMU8095138",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0006"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-13",
+   "current_eta": "2026-11-16",
+   "planned_delivery": "2026-11-17",
+   "delivered_date": "2026-11-20"
+  },
+  {
+   "shipment_id": "SHP-000210",
+   "po_number": "PO-10210",
+   "container_id": "DEMU9550638",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USSEA",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0034",
+    "SKU-0036"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-05",
+   "current_eta": "2027-01-05",
+   "planned_delivery": "2027-01-09",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000211",
+   "po_number": "PO-10211",
+   "container_id": "DEMU6492310",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSEA",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0017",
+    "SKU-0027",
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-22",
+   "current_eta": "2026-12-22",
+   "planned_delivery": "2026-12-26",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000212",
+   "po_number": "PO-10212",
+   "container_id": "DEMU3543205",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USSAV",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0004",
+    "SKU-0008",
+    "SKU-0037"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000213",
+   "po_number": "PO-10213",
+   "container_id": "DEMU5483051",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USSEA",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0001",
+    "SKU-0012",
+    "SKU-0029"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-15",
+   "current_eta": "2026-11-15",
+   "planned_delivery": "2026-11-19",
+   "delivered_date": "2026-11-19"
+  },
+  {
+   "shipment_id": "SHP-000214",
+   "po_number": "PO-10214",
+   "container_id": "DEMU4212394",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USCHS",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0026",
+    "SKU-0036",
+    "SKU-0037"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-02",
+   "current_eta": "2027-01-05",
+   "planned_delivery": "2027-01-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000215",
+   "po_number": "PO-10215",
+   "container_id": "DEMU3309009",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0008",
+    "SKU-0029"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-22",
+   "current_eta": "2026-12-31",
+   "planned_delivery": "2026-12-26",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000216",
+   "po_number": "PO-10216",
+   "container_id": "DEMU7778564",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USLAX",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0035"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-14",
+   "current_eta": "2026-12-14",
+   "planned_delivery": "2026-12-18",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000217",
+   "po_number": "PO-10217",
+   "container_id": "DEMU6370943",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0010"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-12",
+   "current_eta": "2026-12-12",
+   "planned_delivery": "2026-12-16",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000218",
+   "po_number": "PO-10218",
+   "container_id": "DEMU9144442",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USCHS",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0008"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-11",
+   "current_eta": "2026-12-11",
+   "planned_delivery": "2026-12-15",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000219",
+   "po_number": "PO-10219",
+   "container_id": "DEMU5128283",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USCHS",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0002",
+    "SKU-0020",
+    "SKU-0032"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-04",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-08",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000220",
+   "po_number": "PO-10220",
+   "container_id": "DEMU5329706",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0005"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000221",
+   "po_number": "PO-10221",
+   "container_id": "DEMU6718424",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USSAV",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0004",
+    "SKU-0008",
+    "SKU-0032"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000222",
+   "po_number": "PO-10222",
+   "container_id": "DEMU1940447",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USOAK",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0025",
+    "SKU-0040"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-15",
+   "current_eta": "2026-12-15",
+   "planned_delivery": "2026-12-19",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000223",
+   "po_number": "PO-10223",
+   "container_id": "DEMU8486589",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USLAX",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0028",
+    "SKU-0029"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-29",
+   "current_eta": "2026-12-29",
+   "planned_delivery": "2027-01-02",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000224",
+   "po_number": "PO-10224",
+   "container_id": "DEMU2103944",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSAV",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0006",
+    "SKU-0022"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-10",
+   "current_eta": "2026-11-12",
+   "planned_delivery": "2026-11-14",
+   "delivered_date": "2026-11-16"
+  },
+  {
+   "shipment_id": "SHP-000225",
+   "po_number": "PO-10225",
+   "container_id": "DEMU2876794",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USCHS",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0024"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-02",
+   "current_eta": "2027-01-02",
+   "planned_delivery": "2027-01-06",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000226",
+   "po_number": "PO-10226",
+   "container_id": "DEMU6555228",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0038"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-27",
+   "current_eta": "2026-12-30",
+   "planned_delivery": "2026-12-31",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000227",
+   "po_number": "PO-10227",
+   "container_id": "DEMU7736015",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USLAX",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0020"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000228",
+   "po_number": "PO-10228",
+   "container_id": "DEMU2620523",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0007",
+    "SKU-0016",
+    "SKU-0024"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-13",
+   "current_eta": "2026-12-20",
+   "planned_delivery": "2026-12-17",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000229",
+   "po_number": "PO-10229",
+   "container_id": "DEMU7537269",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USCHS",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0024",
+    "SKU-0027"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-22",
+   "current_eta": "2026-11-22",
+   "planned_delivery": "2026-11-26",
+   "delivered_date": "2026-11-26"
+  },
+  {
+   "shipment_id": "SHP-000230",
+   "po_number": "PO-10230",
+   "container_id": "DEMU7428247",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USORF",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0034",
+    "SKU-0038",
+    "SKU-0039"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-03",
+   "current_eta": "2026-12-03",
+   "planned_delivery": "2026-12-07",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000231",
+   "po_number": "PO-10231",
+   "container_id": "DEMU9104628",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0010",
+    "SKU-0033"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000232",
+   "po_number": "PO-10232",
+   "container_id": "DEMU4910285",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USLAX",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0017"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-17",
+   "current_eta": "2026-11-17",
+   "planned_delivery": "2026-11-21",
+   "delivered_date": "2026-11-21"
+  },
+  {
+   "shipment_id": "SHP-000233",
+   "po_number": "PO-10233",
+   "container_id": "DEMU1968263",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USHOU",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0008",
+    "SKU-0025",
+    "SKU-0038"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000234",
+   "po_number": "PO-10234",
+   "container_id": "DEMU3503478",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USLAX",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0039"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-16",
+   "current_eta": "2026-11-16",
+   "planned_delivery": "2026-11-20",
+   "delivered_date": "2026-11-20"
+  },
+  {
+   "shipment_id": "SHP-000235",
+   "po_number": "PO-10235",
+   "container_id": "DEMU3193030",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0034"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-10",
+   "current_eta": "2026-12-10",
+   "planned_delivery": "2026-12-14",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000236",
+   "po_number": "PO-10236",
+   "container_id": "DEMU2533905",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USHOU",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0039"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-18",
+   "current_eta": "2026-12-18",
+   "planned_delivery": "2026-12-22",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000237",
+   "po_number": "PO-10237",
+   "container_id": "DEMU1125075",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USCHS",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0030"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000238",
+   "po_number": "PO-10238",
+   "container_id": "DEMU1705938",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0014",
+    "SKU-0018"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-07",
+   "current_eta": "2026-11-07",
+   "planned_delivery": "2026-11-11",
+   "delivered_date": "2026-11-11"
+  },
+  {
+   "shipment_id": "SHP-000239",
+   "po_number": "PO-10239",
+   "container_id": "DEMU2829958",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USNYC",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0014",
+    "SKU-0033"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-06",
+   "current_eta": "2026-11-06",
+   "planned_delivery": "2026-11-10",
+   "delivered_date": "2026-11-10"
+  },
+  {
+   "shipment_id": "SHP-000240",
+   "po_number": "PO-10240",
+   "container_id": "DEMU1911344",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSAV",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0006",
+    "SKU-0018",
+    "SKU-0025"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-11",
+   "current_eta": "2026-12-11",
+   "planned_delivery": "2026-12-15",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000241",
+   "po_number": "PO-10241",
+   "container_id": "DEMU3299131",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USLGB",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0001",
+    "SKU-0002",
+    "SKU-0008"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-28",
+   "current_eta": "2026-12-28",
+   "planned_delivery": "2027-01-01",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000242",
+   "po_number": "PO-10242",
+   "container_id": "DEMU2738469",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USORF",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0036"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-06",
+   "current_eta": "2027-01-06",
+   "planned_delivery": "2027-01-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000243",
+   "po_number": "PO-10243",
+   "container_id": "DEMU1884167",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0003",
+    "SKU-0007"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-09",
+   "current_eta": "2026-12-09",
+   "planned_delivery": "2026-12-13",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000244",
+   "po_number": "PO-10244",
+   "container_id": "DEMU9811147",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USSEA",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0030"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-27",
+   "current_eta": "2026-11-27",
+   "planned_delivery": "2026-12-01",
+   "delivered_date": "2026-12-01"
+  },
+  {
+   "shipment_id": "SHP-000245",
+   "po_number": "PO-10245",
+   "container_id": "DEMU8619704",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSAV",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0013",
+    "SKU-0021",
+    "SKU-0027"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-16",
+   "current_eta": "2026-11-16",
+   "planned_delivery": "2026-11-20",
+   "delivered_date": "2026-11-20"
+  },
+  {
+   "shipment_id": "SHP-000246",
+   "po_number": "PO-10246",
+   "container_id": "DEMU5554714",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USSEA",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0010",
+    "SKU-0012"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000247",
+   "po_number": "PO-10247",
+   "container_id": "DEMU2594040",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USTIW",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0005"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000248",
+   "po_number": "PO-10248",
+   "container_id": "DEMU9379263",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0005",
+    "SKU-0013",
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-01",
+   "current_eta": "2027-01-04",
+   "planned_delivery": "2027-01-05",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000249",
+   "po_number": "PO-10249",
+   "container_id": "DEMU9329560",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USTIW",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0012",
+    "SKU-0040"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-08",
+   "current_eta": "2026-11-08",
+   "planned_delivery": "2026-11-12",
+   "delivered_date": "2026-11-12"
+  },
+  {
+   "shipment_id": "SHP-000250",
+   "po_number": "PO-10250",
+   "container_id": "DEMU4904056",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USNYC",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0012"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-07",
+   "current_eta": "2026-11-09",
+   "planned_delivery": "2026-11-11",
+   "delivered_date": "2026-11-13"
+  },
+  {
+   "shipment_id": "SHP-000251",
+   "po_number": "PO-10251",
+   "container_id": "DEMU4337590",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USLAX",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0004",
+    "SKU-0019"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-11-30",
+   "current_eta": "2026-12-03",
+   "planned_delivery": "2026-12-04",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000252",
+   "po_number": "PO-10252",
+   "container_id": "DEMU2945371",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USSEA",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0029"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-02",
+   "current_eta": "2026-11-16",
+   "planned_delivery": "2026-11-06",
+   "delivered_date": "2026-11-20"
+  },
+  {
+   "shipment_id": "SHP-000253",
+   "po_number": "PO-10253",
+   "container_id": "DEMU1766995",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USCHS",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0010",
+    "SKU-0018"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-05",
+   "current_eta": "2027-01-05",
+   "planned_delivery": "2027-01-09",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000254",
+   "po_number": "PO-10254",
+   "container_id": "DEMU5555582",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USHOU",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0005",
+    "SKU-0018",
+    "SKU-0020"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000255",
+   "po_number": "PO-10255",
+   "container_id": "DEMU2192546",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0017",
+    "SKU-0024",
+    "SKU-0027"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-08",
+   "current_eta": "2026-11-08",
+   "planned_delivery": "2026-11-12",
+   "delivered_date": "2026-11-12"
+  },
+  {
+   "shipment_id": "SHP-000256",
+   "po_number": "PO-10256",
+   "container_id": "DEMU7328151",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0030"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-05",
+   "current_eta": "2026-11-16",
+   "planned_delivery": "2026-11-09",
+   "delivered_date": "2026-11-20"
+  },
+  {
+   "shipment_id": "SHP-000257",
+   "po_number": "PO-10257",
+   "container_id": "DEMU6089704",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USNYC",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0003",
+    "SKU-0025",
+    "SKU-0034"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-02",
+   "current_eta": "2026-12-02",
+   "planned_delivery": "2026-12-06",
+   "delivered_date": "2026-12-06"
+  },
+  {
+   "shipment_id": "SHP-000258",
+   "po_number": "PO-10258",
+   "container_id": "DEMU1239959",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0037"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-14",
+   "current_eta": "2026-11-14",
+   "planned_delivery": "2026-11-18",
+   "delivered_date": "2026-11-18"
+  },
+  {
+   "shipment_id": "SHP-000259",
+   "po_number": "PO-10259",
+   "container_id": "DEMU3435812",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USLGB",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0032"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000260",
+   "po_number": "PO-10260",
+   "container_id": "DEMU1431796",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USOAK",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0003",
+    "SKU-0008"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-07",
+   "current_eta": "2026-12-07",
+   "planned_delivery": "2026-12-11",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000261",
+   "po_number": "PO-10261",
+   "container_id": "DEMU3171827",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0004",
+    "SKU-0025",
+    "SKU-0033"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-19",
+   "current_eta": "2026-11-19",
+   "planned_delivery": "2026-11-23",
+   "delivered_date": "2026-11-23"
+  },
+  {
+   "shipment_id": "SHP-000262",
+   "po_number": "PO-10262",
+   "container_id": "DEMU4501069",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USCHS",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0010"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-16",
+   "current_eta": "2026-11-16",
+   "planned_delivery": "2026-11-20",
+   "delivered_date": "2026-11-20"
+  },
+  {
+   "shipment_id": "SHP-000263",
+   "po_number": "PO-10263",
+   "container_id": "DEMU3481356",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USLGB",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0013",
+    "SKU-0021"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-28",
+   "current_eta": "2026-11-28",
+   "planned_delivery": "2026-12-02",
+   "delivered_date": "2026-12-02"
+  },
+  {
+   "shipment_id": "SHP-000264",
+   "po_number": "PO-10264",
+   "container_id": "DEMU3230849",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USTIW",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0017",
+    "SKU-0034",
+    "SKU-0036"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-07",
+   "current_eta": "2026-11-07",
+   "planned_delivery": "2026-11-11",
+   "delivered_date": "2026-11-11"
+  },
+  {
+   "shipment_id": "SHP-000265",
+   "po_number": "PO-10265",
+   "container_id": "DEMU7493127",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USLAX",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0012",
+    "SKU-0022",
+    "SKU-0023"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-29",
+   "current_eta": "2026-11-29",
+   "planned_delivery": "2026-12-03",
+   "delivered_date": "2026-12-03"
+  },
+  {
+   "shipment_id": "SHP-000266",
+   "po_number": "PO-10266",
+   "container_id": "DEMU9417835",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USTIW",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0010",
+    "SKU-0022",
+    "SKU-0026"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-09",
+   "current_eta": "2026-11-09",
+   "planned_delivery": "2026-11-13",
+   "delivered_date": "2026-11-13"
+  },
+  {
+   "shipment_id": "SHP-000267",
+   "po_number": "PO-10267",
+   "container_id": "DEMU6572655",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USNYC",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0017",
+    "SKU-0019",
+    "SKU-0025"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-13",
+   "current_eta": "2026-11-13",
+   "planned_delivery": "2026-11-17",
+   "delivered_date": "2026-11-17"
+  },
+  {
+   "shipment_id": "SHP-000268",
+   "po_number": "PO-10268",
+   "container_id": "DEMU8196503",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USLAX",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0015"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-19",
+   "current_eta": "2026-12-19",
+   "planned_delivery": "2026-12-23",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000269",
+   "po_number": "PO-10269",
+   "container_id": "DEMU7456148",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USOAK",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0022",
+    "SKU-0023"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-20",
+   "current_eta": "2026-11-20",
+   "planned_delivery": "2026-11-24",
+   "delivered_date": "2026-11-24"
+  },
+  {
+   "shipment_id": "SHP-000270",
+   "po_number": "PO-10270",
+   "container_id": "DEMU3182854",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0033"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-22",
+   "current_eta": "2026-11-22",
+   "planned_delivery": "2026-11-26",
+   "delivered_date": "2026-11-26"
+  },
+  {
+   "shipment_id": "SHP-000271",
+   "po_number": "PO-10271",
+   "container_id": "DEMU9466247",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USOAK",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0010"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2027-01-01",
+   "current_eta": "2027-01-01",
+   "planned_delivery": "2027-01-05",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000272",
+   "po_number": "PO-10272",
+   "container_id": "DEMU6781892",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0013",
+    "SKU-0035"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-24",
+   "current_eta": "2026-11-24",
+   "planned_delivery": "2026-11-28",
+   "delivered_date": "2026-11-28"
+  },
+  {
+   "shipment_id": "SHP-000273",
+   "po_number": "PO-10273",
+   "container_id": "DEMU4954023",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USCHS",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0026",
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-29",
+   "current_eta": "2026-12-29",
+   "planned_delivery": "2027-01-02",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000274",
+   "po_number": "PO-10274",
+   "container_id": "DEMU3945352",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USSEA",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0008",
+    "SKU-0018",
+    "SKU-0019"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-05",
+   "current_eta": "2026-11-05",
+   "planned_delivery": "2026-11-09",
+   "delivered_date": "2026-11-09"
+  },
+  {
+   "shipment_id": "SHP-000275",
+   "po_number": "PO-10275",
+   "container_id": "DEMU9475320",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0038"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-12-01",
+   "current_eta": "2026-12-01",
+   "planned_delivery": "2026-12-05",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000276",
+   "po_number": "PO-10276",
+   "container_id": "DEMU2846607",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLGB",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0033"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-27",
+   "current_eta": "2027-01-05",
+   "planned_delivery": "2026-12-31",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000277",
+   "po_number": "PO-10277",
+   "container_id": "DEMU6873926",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0009",
+    "SKU-0016"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-06",
+   "current_eta": "2026-12-06",
+   "planned_delivery": "2026-12-10",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000278",
+   "po_number": "PO-10278",
+   "container_id": "DEMU4152620",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0002"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-27",
+   "current_eta": "2026-12-27",
+   "planned_delivery": "2026-12-31",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000279",
+   "po_number": "PO-10279",
+   "container_id": "DEMU4304805",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USOAK",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0010",
+    "SKU-0014",
+    "SKU-0017"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-06",
+   "current_eta": "2026-11-06",
+   "planned_delivery": "2026-11-10",
+   "delivered_date": "2026-11-10"
+  },
+  {
+   "shipment_id": "SHP-000280",
+   "po_number": "PO-10280",
+   "container_id": "DEMU4847147",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0038"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-31",
+   "current_eta": "2026-12-31",
+   "planned_delivery": "2027-01-04",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000281",
+   "po_number": "PO-10281",
+   "container_id": "DEMU9760172",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USLAX",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0011",
+    "SKU-0034"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-21",
+   "current_eta": "2026-12-24",
+   "planned_delivery": "2026-12-25",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000282",
+   "po_number": "PO-10282",
+   "container_id": "DEMU3770871",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USLAX",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0002"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-14",
+   "current_eta": "2026-11-14",
+   "planned_delivery": "2026-11-18",
+   "delivered_date": "2026-11-18"
+  },
+  {
+   "shipment_id": "SHP-000283",
+   "po_number": "PO-10283",
+   "container_id": "DEMU7625303",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USORF",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0023"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-03",
+   "current_eta": "2026-11-03",
+   "planned_delivery": "2026-11-07",
+   "delivered_date": "2026-11-07"
+  },
+  {
+   "shipment_id": "SHP-000284",
+   "po_number": "PO-10284",
+   "container_id": "DEMU5021553",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USLGB",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0004",
+    "SKU-0022"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-16",
+   "current_eta": "2026-12-16",
+   "planned_delivery": "2026-12-20",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000285",
+   "po_number": "PO-10285",
+   "container_id": "DEMU6341613",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USORF",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0016",
+    "SKU-0024",
+    "SKU-0025"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-05",
+   "current_eta": "2026-11-05",
+   "planned_delivery": "2026-11-09",
+   "delivered_date": "2026-11-09"
+  },
+  {
+   "shipment_id": "SHP-000286",
+   "po_number": "PO-10286",
+   "container_id": "DEMU7921121",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USLGB",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0021",
+    "SKU-0027"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-21",
+   "current_eta": "2026-12-24",
+   "planned_delivery": "2026-12-25",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000287",
+   "po_number": "PO-10287",
+   "container_id": "DEMU3076908",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "CNSHA",
+   "port_code": "USLGB",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0008",
+    "SKU-0015",
+    "SKU-0026"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-22",
+   "current_eta": "2026-12-22",
+   "planned_delivery": "2026-12-26",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000288",
+   "po_number": "PO-10288",
+   "container_id": "DEMU7570286",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USHOU",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0005",
+    "SKU-0037"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-12",
+   "current_eta": "2026-12-15",
+   "planned_delivery": "2026-12-16",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000289",
+   "po_number": "PO-10289",
+   "container_id": "DEMU2291589",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USNYC",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0005",
+    "SKU-0024",
+    "SKU-0029"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-29",
+   "current_eta": "2026-11-29",
+   "planned_delivery": "2026-12-03",
+   "delivered_date": "2026-12-03"
+  },
+  {
+   "shipment_id": "SHP-000290",
+   "po_number": "PO-10290",
+   "container_id": "DEMU7133343",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USLGB",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0020"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-29",
+   "current_eta": "2026-12-29",
+   "planned_delivery": "2027-01-02",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000291",
+   "po_number": "PO-10291",
+   "container_id": "DEMU1672283",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USCHS",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0008"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-11-30",
+   "current_eta": "2026-11-30",
+   "planned_delivery": "2026-12-04",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000292",
+   "po_number": "PO-10292",
+   "container_id": "DEMU3166807",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "DEHAM",
+   "port_code": "USSEA",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0002",
+    "SKU-0006",
+    "SKU-0024"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-08",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000293",
+   "po_number": "PO-10293",
+   "container_id": "DEMU6306156",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "TWKHH",
+   "port_code": "USOAK",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0012",
+    "SKU-0013",
+    "SKU-0018"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-14",
+   "current_eta": "2026-12-18",
+   "planned_delivery": "2026-12-18",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000294",
+   "po_number": "PO-10294",
+   "container_id": "DEMU6750524",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "KRPUS",
+   "port_code": "USHOU",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0011",
+    "SKU-0013"
+   ],
+   "stage": "at_port",
+   "planned_eta": "2026-12-08",
+   "current_eta": "2026-12-13",
+   "planned_delivery": "2026-12-12",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000295",
+   "po_number": "PO-10295",
+   "container_id": "DEMU8841350",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "CNNGB",
+   "port_code": "USSAV",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0028"
+   ],
+   "stage": "gate_out",
+   "planned_eta": "2026-11-30",
+   "current_eta": "2026-11-30",
+   "planned_delivery": "2026-12-04",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000296",
+   "po_number": "PO-10296",
+   "container_id": "DEMU2985539",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USTIW",
+   "destination": "Plant 1 - Ohio",
+   "skus": [
+    "SKU-0005",
+    "SKU-0016",
+    "SKU-0038"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-18",
+   "current_eta": "2026-12-29",
+   "planned_delivery": "2026-12-22",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000297",
+   "po_number": "PO-10297",
+   "container_id": "DEMU5836095",
+   "carrier": "Carrier C (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USLAX",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0009",
+    "SKU-0022",
+    "SKU-0033"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-12-04",
+   "current_eta": "2026-12-05",
+   "planned_delivery": "2026-12-08",
+   "delivered_date": "2026-12-09"
+  },
+  {
+   "shipment_id": "SHP-000298",
+   "po_number": "PO-10298",
+   "container_id": "DEMU9214800",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "MXZLO",
+   "port_code": "USORF",
+   "destination": "Plant 3 - Texas",
+   "skus": [
+    "SKU-0022"
+   ],
+   "stage": "delivered",
+   "planned_eta": "2026-11-22",
+   "current_eta": "2026-11-22",
+   "planned_delivery": "2026-11-26",
+   "delivered_date": "2026-11-26"
+  },
+  {
+   "shipment_id": "SHP-000299",
+   "po_number": "PO-10299",
+   "container_id": "DEMU6083975",
+   "carrier": "Carrier B (illustrative)",
+   "origin": "INNSA",
+   "port_code": "USNYC",
+   "destination": "Plant 2 - Tennessee",
+   "skus": [
+    "SKU-0032"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-24",
+   "current_eta": "2026-12-24",
+   "planned_delivery": "2026-12-28",
+   "delivered_date": null
+  },
+  {
+   "shipment_id": "SHP-000300",
+   "po_number": "PO-10300",
+   "container_id": "DEMU1882410",
+   "carrier": "Carrier A (illustrative)",
+   "origin": "VNSGN",
+   "port_code": "USSAV",
+   "destination": "DC - Illinois",
+   "skus": [
+    "SKU-0007"
+   ],
+   "stage": "in_transit",
+   "planned_eta": "2026-12-28",
+   "current_eta": "2026-12-28",
+   "planned_delivery": "2027-01-01",
+   "delivered_date": null
+  }
+ ]
+}

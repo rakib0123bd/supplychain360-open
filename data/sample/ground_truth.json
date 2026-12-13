@@ -1,0 +1,630 @@
+{
+ "SHP-000001": {
+  "FREIGHT_DELAY": "critical",
+  "INVENTORY_RISK": "critical",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000002": {
+  "DND_EXPOSURE": "critical",
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000003": {},
+ "SHP-000004": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000005": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000006": {},
+ "SHP-000007": {},
+ "SHP-000008": {},
+ "SHP-000009": {},
+ "SHP-000010": {
+  "DND_EXPOSURE": "critical",
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000011": {
+  "DATA_MISMATCH": "low",
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000012": {},
+ "SHP-000013": {
+  "DATA_MISMATCH": "low"
+ },
+ "SHP-000014": {
+  "DATA_MISMATCH": "medium"
+ },
+ "SHP-000015": {
+  "DATA_MISMATCH": "low"
+ },
+ "SHP-000016": {
+  "DATA_MISMATCH": "medium",
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000017": {},
+ "SHP-000018": {},
+ "SHP-000019": {},
+ "SHP-000020": {
+  "DATA_MISMATCH": "low"
+ },
+ "SHP-000021": {},
+ "SHP-000022": {
+  "FREIGHT_DELAY": "critical"
+ },
+ "SHP-000023": {},
+ "SHP-000024": {
+  "DND_EXPOSURE": "high",
+  "INVENTORY_RISK": "high",
+  "PORT_CONGESTION": "high",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000025": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000026": {
+  "DND_EXPOSURE": "critical",
+  "FREIGHT_DELAY": "critical"
+ },
+ "SHP-000027": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000028": {
+  "FREIGHT_DELAY": "medium",
+  "INVENTORY_RISK": "high",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000029": {
+  "FREIGHT_DELAY": "medium",
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000030": {},
+ "SHP-000031": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000032": {},
+ "SHP-000033": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000034": {},
+ "SHP-000035": {
+  "DND_EXPOSURE": "high"
+ },
+ "SHP-000036": {},
+ "SHP-000037": {},
+ "SHP-000038": {},
+ "SHP-000039": {},
+ "SHP-000040": {
+  "DATA_MISMATCH": "medium",
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000041": {},
+ "SHP-000042": {},
+ "SHP-000043": {
+  "FREIGHT_DELAY": "high"
+ },
+ "SHP-000044": {},
+ "SHP-000045": {},
+ "SHP-000046": {
+  "DND_EXPOSURE": "high"
+ },
+ "SHP-000047": {
+  "DND_EXPOSURE": "high",
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000048": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000049": {},
+ "SHP-000050": {},
+ "SHP-000051": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000052": {},
+ "SHP-000053": {},
+ "SHP-000054": {},
+ "SHP-000055": {
+  "DATA_MISMATCH": "low"
+ },
+ "SHP-000056": {
+  "DATA_MISMATCH": "medium"
+ },
+ "SHP-000057": {
+  "FREIGHT_DELAY": "medium",
+  "INVENTORY_RISK": "high",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000058": {},
+ "SHP-000059": {},
+ "SHP-000060": {
+  "DND_EXPOSURE": "high",
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000061": {
+  "DND_EXPOSURE": "critical",
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000062": {},
+ "SHP-000063": {},
+ "SHP-000064": {},
+ "SHP-000065": {},
+ "SHP-000066": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000067": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000068": {},
+ "SHP-000069": {},
+ "SHP-000070": {},
+ "SHP-000071": {},
+ "SHP-000072": {},
+ "SHP-000073": {},
+ "SHP-000074": {},
+ "SHP-000075": {
+  "DATA_MISMATCH": "medium",
+  "FREIGHT_DELAY": "high"
+ },
+ "SHP-000076": {},
+ "SHP-000077": {},
+ "SHP-000078": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000079": {
+  "DATA_MISMATCH": "low"
+ },
+ "SHP-000080": {
+  "DND_EXPOSURE": "critical",
+  "FREIGHT_DELAY": "high"
+ },
+ "SHP-000081": {},
+ "SHP-000082": {},
+ "SHP-000083": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000084": {},
+ "SHP-000085": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000086": {
+  "DATA_MISMATCH": "medium",
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000087": {
+  "INVENTORY_RISK": "critical"
+ },
+ "SHP-000088": {},
+ "SHP-000089": {},
+ "SHP-000090": {
+  "DATA_MISMATCH": "high",
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000091": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000092": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000093": {},
+ "SHP-000094": {},
+ "SHP-000095": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000096": {},
+ "SHP-000097": {},
+ "SHP-000098": {},
+ "SHP-000099": {},
+ "SHP-000100": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000101": {},
+ "SHP-000102": {},
+ "SHP-000103": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000104": {
+  "INVENTORY_RISK": "high",
+  "PORT_CONGESTION": "high",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000105": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000106": {},
+ "SHP-000107": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000108": {},
+ "SHP-000109": {},
+ "SHP-000110": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000111": {},
+ "SHP-000112": {
+  "FREIGHT_DELAY": "high",
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000113": {},
+ "SHP-000114": {},
+ "SHP-000115": {},
+ "SHP-000116": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000117": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000118": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000119": {},
+ "SHP-000120": {},
+ "SHP-000121": {},
+ "SHP-000122": {},
+ "SHP-000123": {},
+ "SHP-000124": {},
+ "SHP-000125": {},
+ "SHP-000126": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000127": {},
+ "SHP-000128": {},
+ "SHP-000129": {
+  "DND_EXPOSURE": "critical",
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000130": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000131": {},
+ "SHP-000132": {
+  "FREIGHT_DELAY": "high",
+  "INVENTORY_RISK": "high",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000133": {},
+ "SHP-000134": {},
+ "SHP-000135": {
+  "DATA_MISMATCH": "medium"
+ },
+ "SHP-000136": {
+  "DND_EXPOSURE": "high",
+  "FREIGHT_DELAY": "high"
+ },
+ "SHP-000137": {
+  "DND_EXPOSURE": "critical",
+  "INVENTORY_RISK": "critical"
+ },
+ "SHP-000138": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000139": {},
+ "SHP-000140": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000141": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000142": {},
+ "SHP-000143": {},
+ "SHP-000144": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000145": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000146": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000147": {},
+ "SHP-000148": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000149": {
+  "DATA_MISMATCH": "medium"
+ },
+ "SHP-000150": {
+  "DND_EXPOSURE": "critical",
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000151": {},
+ "SHP-000152": {
+  "INVENTORY_RISK": "critical"
+ },
+ "SHP-000153": {},
+ "SHP-000154": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000155": {},
+ "SHP-000156": {},
+ "SHP-000157": {},
+ "SHP-000158": {
+  "INVENTORY_RISK": "high",
+  "PORT_CONGESTION": "high",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000159": {},
+ "SHP-000160": {},
+ "SHP-000161": {},
+ "SHP-000162": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000163": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000164": {
+  "FREIGHT_DELAY": "high",
+  "INVENTORY_RISK": "high",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000165": {},
+ "SHP-000166": {
+  "DND_EXPOSURE": "critical",
+  "FREIGHT_DELAY": "high",
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000167": {},
+ "SHP-000168": {},
+ "SHP-000169": {},
+ "SHP-000170": {
+  "INVENTORY_RISK": "critical"
+ },
+ "SHP-000171": {},
+ "SHP-000172": {},
+ "SHP-000173": {
+  "DATA_MISMATCH": "medium"
+ },
+ "SHP-000174": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000175": {
+  "FREIGHT_DELAY": "medium",
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000176": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000177": {
+  "DATA_MISMATCH": "high"
+ },
+ "SHP-000178": {},
+ "SHP-000179": {},
+ "SHP-000180": {
+  "INVENTORY_RISK": "critical"
+ },
+ "SHP-000181": {},
+ "SHP-000182": {},
+ "SHP-000183": {},
+ "SHP-000184": {
+  "DATA_MISMATCH": "medium",
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000185": {},
+ "SHP-000186": {},
+ "SHP-000187": {},
+ "SHP-000188": {},
+ "SHP-000189": {},
+ "SHP-000190": {},
+ "SHP-000191": {
+  "FREIGHT_DELAY": "high",
+  "INVENTORY_RISK": "critical",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000192": {},
+ "SHP-000193": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000194": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000195": {},
+ "SHP-000196": {},
+ "SHP-000197": {},
+ "SHP-000198": {},
+ "SHP-000199": {},
+ "SHP-000200": {},
+ "SHP-000201": {},
+ "SHP-000202": {
+  "FREIGHT_DELAY": "critical"
+ },
+ "SHP-000203": {},
+ "SHP-000204": {
+  "DND_EXPOSURE": "critical",
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000205": {},
+ "SHP-000206": {},
+ "SHP-000207": {},
+ "SHP-000208": {},
+ "SHP-000209": {},
+ "SHP-000210": {
+  "INVENTORY_RISK": "critical"
+ },
+ "SHP-000211": {
+  "DATA_MISMATCH": "high",
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000212": {
+  "DND_EXPOSURE": "critical",
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000213": {},
+ "SHP-000214": {
+  "FREIGHT_DELAY": "medium",
+  "INVENTORY_RISK": "critical",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000215": {
+  "FREIGHT_DELAY": "high"
+ },
+ "SHP-000216": {},
+ "SHP-000217": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000218": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000219": {
+  "DND_EXPOSURE": "critical",
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000220": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000221": {},
+ "SHP-000222": {},
+ "SHP-000223": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000224": {},
+ "SHP-000225": {},
+ "SHP-000226": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000227": {},
+ "SHP-000228": {
+  "FREIGHT_DELAY": "high",
+  "INVENTORY_RISK": "high",
+  "PORT_CONGESTION": "high",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000229": {},
+ "SHP-000230": {
+  "DND_EXPOSURE": "high"
+ },
+ "SHP-000231": {},
+ "SHP-000232": {},
+ "SHP-000233": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000234": {},
+ "SHP-000235": {},
+ "SHP-000236": {},
+ "SHP-000237": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000238": {
+  "DATA_MISMATCH": "low"
+ },
+ "SHP-000239": {},
+ "SHP-000240": {
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000241": {},
+ "SHP-000242": {
+  "INVENTORY_RISK": "critical"
+ },
+ "SHP-000243": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000244": {},
+ "SHP-000245": {},
+ "SHP-000246": {},
+ "SHP-000247": {
+  "DND_EXPOSURE": "high",
+  "PORT_CONGESTION": "high"
+ },
+ "SHP-000248": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000249": {},
+ "SHP-000250": {},
+ "SHP-000251": {
+  "DND_EXPOSURE": "critical",
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000252": {},
+ "SHP-000253": {},
+ "SHP-000254": {},
+ "SHP-000255": {},
+ "SHP-000256": {},
+ "SHP-000257": {},
+ "SHP-000258": {},
+ "SHP-000259": {
+  "DATA_MISMATCH": "low"
+ },
+ "SHP-000260": {
+  "DATA_MISMATCH": "high",
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000261": {},
+ "SHP-000262": {},
+ "SHP-000263": {
+  "DATA_MISMATCH": "low"
+ },
+ "SHP-000264": {},
+ "SHP-000265": {},
+ "SHP-000266": {},
+ "SHP-000267": {},
+ "SHP-000268": {},
+ "SHP-000269": {},
+ "SHP-000270": {
+  "DATA_MISMATCH": "medium"
+ },
+ "SHP-000271": {},
+ "SHP-000272": {},
+ "SHP-000273": {},
+ "SHP-000274": {},
+ "SHP-000275": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000276": {
+  "FREIGHT_DELAY": "high"
+ },
+ "SHP-000277": {
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000278": {
+  "DATA_MISMATCH": "medium"
+ },
+ "SHP-000279": {
+  "DATA_MISMATCH": "high"
+ },
+ "SHP-000280": {},
+ "SHP-000281": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000282": {},
+ "SHP-000283": {},
+ "SHP-000284": {},
+ "SHP-000285": {},
+ "SHP-000286": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000287": {},
+ "SHP-000288": {
+  "DND_EXPOSURE": "critical",
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000289": {},
+ "SHP-000290": {},
+ "SHP-000291": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000292": {
+  "DND_EXPOSURE": "critical"
+ },
+ "SHP-000293": {
+  "FREIGHT_DELAY": "medium"
+ },
+ "SHP-000294": {
+  "FREIGHT_DELAY": "high"
+ },
+ "SHP-000295": {
+  "DND_EXPOSURE": "critical",
+  "INVENTORY_RISK": "high"
+ },
+ "SHP-000296": {
+  "DATA_MISMATCH": "high",
+  "FREIGHT_DELAY": "critical",
+  "INVENTORY_RISK": "high",
+  "PORT_CONGESTION": "high",
+  "PRODUCTION_DISRUPTION": "critical"
+ },
+ "SHP-000297": {},
+ "SHP-000298": {},
+ "SHP-000299": {
+  "DATA_MISMATCH": "high"
+ },
+ "SHP-000300": {
+  "PORT_CONGESTION": "high"
+ }
+}
