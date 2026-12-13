@@ -143,7 +143,7 @@ None of this measures performance in a real supply chain.
 | Independent user testing | Not yet performed. |
 | Independent technical review | None yet. See [`docs/reviews/`](docs/reviews/). |
 | Screenshots / demo video | One dashboard screenshot of the synthetic demo in [`docs/screenshots/`](docs/screenshots/). No demo video yet. |
-| Archived release / DOI | None yet. |
+| Releases / DOI | v0.1.0 is tagged and published as a GitHub release (December 2026). It is not archived and has no DOI yet. |
 | Production deployments | None known. |
 
 ## Documentation
@@ -173,7 +173,7 @@ reports/              generated validation report
 3. Independent user testing with logistics staff; publish the session notes, including problems found.
 4. Authentication and role separation for the API (currently none: run it on a trusted network only).
 5. Carrier and terminal API adapters for the shipments feed.
-6. Tagged release archived with a DOI.
+6. Release archived with a DOI.
 
 ## License and citation
 

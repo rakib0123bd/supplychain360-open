@@ -10,11 +10,11 @@ All notable changes to this project are documented here. The format follows
 - Run the Docker image and `docker-compose.yml` end to end.
 - Independent user testing sessions (see `docs/validation_protocol.md`, section 5).
 - Join test against live exports from the four sibling projects on a shared dataset.
-- Archive a tagged release and add its DOI to `CITATION.cff`.
+- Archive a release and add its DOI to `CITATION.cff`.
 
 ## [0.1.0] - 2026-12-12
 
-Initial prototype.
+First tagged release. Initial prototype.
 
 ### Added
 - Feed contracts and tolerant loaders for shipments, port risk, container D&D risk,
